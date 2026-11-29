@@ -818,12 +818,15 @@ def karaoke_text(c, words, next_start, gold):
 DEFAULT_SIGNATURE = "@f_s_400"                    # توقيع القناة الافتراضي لكل الحلقات (ضع "signature": "" لإلغائه)
 
 
-def build_ass(ep, cues, out_path, fonts):
+def build_ass(ep, cues, out_path, fonts, cuts=None):
     st = ep.get("style", {})
     gold = ass_color(st.get("accent", "#D4A64A"))
     white = ass_color("#FFFFFF")
     soft = ass_color("#000000", 0x70)
     mv = st.get("margin_bottom", 560)
+    # العبارة الافتتاحية كبيرة واضحة (تظهر في غلاف المقطع بصفحة الحساب): أكبر حجم يتسع له أطول سطر
+    _hl = max((len(AR_DIAC.sub("", x)) for x in ((ep.get("hook") or {}).get("text") or "x").split("\n")), default=1)
+    hook_size = int(min(st.get("size_hook", 175), 1550 / max(_hl, 1)))
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -836,10 +839,10 @@ YCbCr Matrix: TV.709
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Narr,{fonts['narration']},{st.get('size', 68)},{white},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.2,2.2,2,110,150,{mv},-1
 Style: Hadith,{fonts['hadith']},{st.get('size_hadith', 70)},{ass_color('#F6EEDC')},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.2,2.2,2,100,140,{mv},-1
-Style: Hook,{fonts['narration']},{st.get('size_hook', 92)},{gold},{white},{soft},{ass_color('#000000', 0x60)},-1,0,0,0,100,100,0,0,1,4,3,8,90,90,{st.get('hook_margin_top', 330)},-1
+Style: Hook,{fonts['narration']},{hook_size},{gold},{white},{ass_color('#000000', 0x20)},{ass_color('#000000', 0x50)},-1,0,0,0,100,100,0,0,1,6,4,8,70,70,{st.get('hook_margin_top', 360)},-1
 Style: Badge,{fonts['narration']},{st.get('size_badge', 40)},{ass_color('#EADCB8')},{white},{soft},{ass_color('#000000', 0x88)},-1,0,0,0,100,100,0,0,3,10,0,9,60,70,{st.get('badge_margin_top', 300)},-1
 Style: Sign,{fonts['narration']},{st.get('size_signature', 66)},{ass_color('#F3E6C4')},{white},{soft},{ass_color('#000000', 0x60)},-1,0,0,0,100,100,1,0,1,3,2.4,8,90,90,{st.get('signature_margin_top', 420)},-1
-Style: Mark,{fonts['narration']},{st.get('size_watermark', 38)},{ass_color('#FFFFFF', 0x58)},{white},{ass_color('#000000', 0xB0)},{ass_color('#000000', 0xC0)},-1,0,0,0,100,100,1,0,1,1.6,1.2,7,60,60,{st.get('watermark_margin_top', 250)},-1
+Style: Mark,{fonts['narration']},{st.get('size_watermark', 44)},{ass_color('#FFFFFF', 0x30)},{white},{ass_color('#000000', 0x80)},{ass_color('#000000', 0xA0)},-1,0,0,0,100,100,1,0,1,2.2,1.6,7,60,60,{st.get('watermark_margin_top', 250)},-1
 Style: Quran,{fonts['quran']},{st.get('size_quran', 76)},{gold},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.4,2.4,2,100,140,{mv},-1
 
 [Events]
@@ -865,8 +868,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         wm = ep.get("watermark", True)
         if wm:
             w0 = (ep.get("hook") or {}).get("end", 0.0) if ep.get("hook") else 0.0
-            if s0 - w0 > 1.0:
-                lines.append(f"Dialogue: 1,{tc(w0)},{tc(s0)},Mark,,0,0,0,," + r"{\fad(400,300)}" + stx)
+            # يتنقل موضعها مع كل لقطة جديدة (طلب المستخدم: ليُلاحظ)، داخل مناطق آمنة بعيدة عن
+            # العبارة الافتتاحية والتوثيق في الزاوية اليمنى والترجمة وأزرار المنصات
+            spots = [(190, 270), (540, 640), (200, 1000), (860, 470), (540, 250), (220, 700), (820, 820), (330, 460)]
+            bounds = sorted({w0, s0} | {c for c in (cuts or []) if w0 < c < s0})
+            k = 0
+            for a_, b_ in zip(bounds, bounds[1:]):
+                if b_ - a_ < 0.4:
+                    continue
+                x_, y_ = spots[k % len(spots)]
+                k += 1
+                lines.append(f"Dialogue: 1,{tc(a_)},{tc(b_)},Mark,,0,0,0,," + r"{\an5\pos(%d,%d)\fad(250,200)}" % (x_, y_) + stx)
     for bd in ep.get("badges", []):                 # توثيق مختصر ثابت في زاوية الشاشة أثناء النص الشرعي
         a_, b_ = bd["cues"]
         bt = bd["text"].replace("{", "(").replace("}", ")")
@@ -1038,7 +1050,7 @@ def cmd_render(ep, args):
         fc.append(f"{prev}[{i}:v]xfade=transition={x}:duration={trans[i]:.4f}:offset={off:.4f}{lab}")
         prev = lab
     ass = b / "subs.ass"
-    build_ass(ep, cues, ass, fonts)
+    build_ass(ep, cues, ass, fonts, cuts=[float(x["start"]) for x in shots])
     fonts_dir = str(user_fonts if user_fonts.exists() else "/usr/share/fonts")
     fade_out = ep.get("fade_out", 1.0)
     fc.append(f"{prev}trim=duration={total:.3f},"
