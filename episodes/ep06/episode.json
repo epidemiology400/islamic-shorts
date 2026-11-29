@@ -27,9 +27,6 @@
  },
  "style": {
   "accent": "#D4A64A",
-  "size": 68,
-  "size_hadith": 86,
-  "size_quran": 96,
   "margin_bottom": 560,
   "karaoke": true,
   "max_shot": 4.0

@@ -837,13 +837,13 @@ YCbCr Matrix: TV.709
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Narr,{fonts['narration']},{st.get('size', 68)},{white},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.2,2.2,2,110,150,{mv},-1
-Style: Hadith,{fonts['hadith']},{st.get('size_hadith', 70)},{ass_color('#F6EEDC')},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.2,2.2,2,100,140,{mv},-1
+Style: Narr,{fonts['narration']},{st.get('size', 84)},{white},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.8,2.6,2,80,110,{mv},-1
+Style: Hadith,{fonts['hadith']},{st.get('size_hadith', 150)},{ass_color('#F6EEDC')},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,4.2,2.8,2,70,100,{mv},-1
 Style: Hook,{fonts['narration']},{hook_size},{gold},{white},{ass_color('#000000', 0x20)},{ass_color('#000000', 0x50)},-1,0,0,0,100,100,0,0,1,6,4,8,70,70,{st.get('hook_margin_top', 360)},-1
-Style: Badge,{fonts['narration']},{st.get('size_badge', 40)},{ass_color('#EADCB8')},{white},{soft},{ass_color('#000000', 0x88)},-1,0,0,0,100,100,0,0,3,10,0,9,60,70,{st.get('badge_margin_top', 300)},-1
+Style: Badge,{fonts['narration']},{st.get('size_badge', 46)},{ass_color('#EADCB8')},{white},{soft},{ass_color('#000000', 0x88)},-1,0,0,0,100,100,0,0,3,10,0,9,60,70,{st.get('badge_margin_top', 300)},-1
 Style: Sign,{fonts['narration']},{st.get('size_signature', 66)},{ass_color('#F3E6C4')},{white},{soft},{ass_color('#000000', 0x60)},-1,0,0,0,100,100,1,0,1,3,2.4,8,90,90,{st.get('signature_margin_top', 420)},-1
 Style: Mark,{fonts['narration']},{st.get('size_watermark', 44)},{ass_color('#FFFFFF', 0x30)},{white},{ass_color('#000000', 0x80)},{ass_color('#000000', 0xA0)},-1,0,0,0,100,100,1,0,1,2.2,1.6,7,60,60,{st.get('watermark_margin_top', 250)},-1
-Style: Quran,{fonts['quran']},{st.get('size_quran', 76)},{gold},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.4,2.4,2,100,140,{mv},-1
+Style: Quran,{fonts['quran']},{st.get('size_quran', 190)},{gold},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,4.4,3,2,70,100,{mv},-1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -899,7 +899,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         for j, p in enumerate(parts):
             p = p.replace("{", "(").replace("}", ")")
             if j > 0 and c.get("ref_second_line"):
-                body.append(r"{\fn" + fonts["narration"] + r"\fs42\c" + ass_color("#D9D9D9") + r"\b0}" + p + r"{\r}")
+                body.append(r"{\fn" + fonts["narration"] + r"\fs52\c" + ass_color("#E6E6E6") + r"\b0}" + p + r"{\r}")
                 continue
             for w in sorted(c.get("highlight", []), key=len, reverse=True):
                 if w in p:
