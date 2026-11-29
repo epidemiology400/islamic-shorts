@@ -815,6 +815,9 @@ def karaoke_text(c, words, next_start, gold):
     return "".join(out)
 
 
+DEFAULT_SIGNATURE = "@f_s_400"                    # توقيع القناة الافتراضي لكل الحلقات (ضع "signature": "" لإلغائه)
+
+
 def build_ass(ep, cues, out_path, fonts):
     st = ep.get("style", {})
     gold = ass_color(st.get("accent", "#D4A64A"))
@@ -835,6 +838,7 @@ Style: Narr,{fonts['narration']},{st.get('size', 68)},{white},{white},{soft},{so
 Style: Hadith,{fonts['hadith']},{st.get('size_hadith', 70)},{ass_color('#F6EEDC')},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.2,2.2,2,100,140,{mv},-1
 Style: Hook,{fonts['narration']},{st.get('size_hook', 92)},{gold},{white},{soft},{ass_color('#000000', 0x60)},-1,0,0,0,100,100,0,0,1,4,3,8,90,90,{st.get('hook_margin_top', 330)},-1
 Style: Badge,{fonts['narration']},{st.get('size_badge', 40)},{ass_color('#EADCB8')},{white},{soft},{ass_color('#000000', 0x88)},-1,0,0,0,100,100,0,0,3,10,0,9,60,70,{st.get('badge_margin_top', 300)},-1
+Style: Sign,{fonts['narration']},{st.get('size_signature', 66)},{ass_color('#F3E6C4')},{white},{soft},{ass_color('#000000', 0x60)},-1,0,0,0,100,100,1,0,1,3,2.4,8,90,90,{st.get('signature_margin_top', 420)},-1
 Style: Quran,{fonts['quran']},{st.get('size_quran', 76)},{gold},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.4,2.4,2,100,140,{mv},-1
 
 [Events]
@@ -848,6 +852,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             ht = ht.replace(w, r"{\c" + white + "}" + w + r"{\c}", 1)
         lines.append(f"Dialogue: 1,{tc(hook.get('start', 0.0))},{tc(hook.get('end', 3.0))},Hook,,0,0,0,,"
                      + r"{\fad(0,280)\fscx112\fscy112\t(0,260,\fscx100\fscy100)}" + ht)
+    sig = ep.get("signature", DEFAULT_SIGNATURE)    # توقيع القناة على آخر لقطة (من بداية الجملة الأخيرة حتى النهاية)
+    if isinstance(sig, str):
+        sig = {"text": sig}
+    if sig and sig.get("text"):
+        s0 = sig.get("start", cues[-1]["start"])
+        s1 = ep.get("duration", cues[-1]["end"] + 1.5)
+        stx = sig["text"].replace("{", "(").replace("}", ")")
+        lines.append(f"Dialogue: 2,{tc(s0)},{tc(s1)},Sign,,0,0,0,," + r"{\fad(500,0)}" + stx)
     for bd in ep.get("badges", []):                 # توثيق مختصر ثابت في زاوية الشاشة أثناء النص الشرعي
         a_, b_ = bd["cues"]
         bt = bd["text"].replace("{", "(").replace("}", ")")
