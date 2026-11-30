@@ -1,0 +1,562 @@
+{
+ "slug": "ep07_akthar_duaa",
+ "title": "أكثرُ دعاءٍ كان يدعو به النبي ﷺ",
+ "duration": 74.38,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "75JSsQU5gqeYrT6IVFDv",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Allan – Deep Arabic Narrator)",
+  "script": "كَانَ هَذَا أَكْثَرَ دُعَاءِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ.\nكَلِمَاتُهُ قَلِيلَةْ، تَحْفَظُهَا فِي لَحْظَةْ،\nلَكِنَّهَا تَجْمَعُ لَكَ خَيْرَ الدُّنْيَا وَخَيْرَ الْآخِرَةْ.\nسَأَلَ قَتَادَةُ أَنَسَ بْنَ مَالِكِنْ رَضِيَ اللَّهُ عَنْهْ:\nأَيُّ دَعْوَتِنْ كَانَ يَدْعُو بِهَا النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَكْثَرْ؟\nقَالَ: كَانَ أَكْثَرُ دَعْوَتِنْ يَدْعُو بِهَا يَقُولْ:\nاللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةْ، وَفِي الْآخِرَةِ حَسَنَةْ،\nوَقِنَا عَذَابَ النَّارْ.\nرَوَاهُ الْبُخَارِيُّ وَمُسْلِمْ.\nوَكَانَ رَاوِيهِ أَنَسْ، إِذَا أَرَادَ أَنْ يَدْعُوَ، دَعَا بِهَا، أَوْ جَعَلَهَا فِي دُعَائِهْ.\nوَأَصْلُهُ فِي كِتَابِ اللَّهْ، قَالَ تَعَالَى:\nوَمِنْهُم مَّن يَقُولُ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَتَنْ\nوَفِي الْآخِرَةِ حَسَنَتَنْ وَقِنَا عَذَابَ النَّارْ.\nحَسَنَةُ الدُّنْيَا: الْعَافِيَةُ، وَالرِّزْقُ الْحَلَالُ، وَالْعِلْمُ النَّافِعُ، وَكُلُّ خَيْرْ.\nوَحَسَنَةُ الْآخِرَةِ: تَيْسِيرُ الْحِسَابْ، وَأَعْلَاهَا الْجَنَّةْ.\nثُمَّ تَخْتِمُهُ بِسُؤَالِ النَّجَاةِ مِنَ النَّارْ.\nفَإِذَا ضَاقَ وَقْتُكْ، أَوْ لَمْ تَدْرِ بِمَا تَدْعُو، فَلَا تَنْسَ هَذِهِ الْكَلِمَاتِ الْجَامِعَةْ.\nاحْفَظْ هَذَا الْمَقْطَعَ لِتَرْجِعَ إِلَيْهِ وَقْتَ حَاجَتِكْ.\nوَاجْعَلْهُ أَكْثَرَ دُعَائِكْ.",
+  "takes_note": "take1 (72.9 ث، 138 كلمة) اعتُمد دون تسريع (R=1.0) ودون صمت مضاف؛ المدة 74.4 ث."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "أكثرُ دعاءِ\nالنبيِّ",
+  "end": 3.0,
+  "highlight": [
+   "أكثرُ"
+  ]
+ },
+ "badges": [
+  {
+   "text": "رواه البخاري ومسلم",
+   "cues": [
+    5,
+    9
+   ]
+  },
+  {
+   "text": "سورة البقرة: 201",
+   "cues": [
+    12,
+    14
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975
+ ],
+ "cues": [
+  {
+   "text": "كان هذا أكثرَ دعاءِ النبيِّ ﷺ",
+   "highlight": [
+    "أكثرَ"
+   ],
+   "start": 0.0,
+   "end": 3.34
+  },
+  {
+   "text": "كلماتُه قليلة، تحفظها في لحظة،",
+   "start": 3.38,
+   "end": 6.48
+  },
+  {
+   "text": "لكنها تجمعُ لك\nخيرَ الدنيا وخيرَ الآخرة",
+   "highlight": [
+    "خيرَ"
+   ],
+   "start": 6.52,
+   "end": 10.16
+  },
+  {
+   "text": "سأل قتادةُ أنسَ بنَ مالكٍ رضي الله عنه:",
+   "spoken": "سأل قتادة أنس بن مالكن رضي الله عنه",
+   "start": 10.2,
+   "end": 13.68
+  },
+  {
+   "text": "«أَيُّ دَعْوَةٍ كَانَ يَدْعُو بِهَا\nالنَّبِيُّ ﷺ أَكْثَرَ؟»",
+   "style": "hadith",
+   "spoken": "أي دعوتن كان يدعو بها النبي صلى الله عليه وسلم أكثر",
+   "start": 13.72,
+   "end": 18.04
+  },
+  {
+   "text": "قَالَ: كَانَ أَكْثَرُ دَعْوَةٍ\nيَدْعُو بِهَا يَقُولُ:",
+   "style": "hadith",
+   "spoken": "قال كان أكثر دعوتن يدعو بها يقول",
+   "start": 18.08,
+   "end": 21.92
+  },
+  {
+   "text": "«اللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً،\nوَفِي الْآخِرَةِ حَسَنَةً،",
+   "style": "hadith",
+   "highlight": [
+    "حَسَنَةً"
+   ],
+   "start": 21.96,
+   "end": 26.48
+  },
+  {
+   "text": "وَقِنَا عَذَابَ النَّارِ»",
+   "style": "hadith",
+   "start": 26.52,
+   "end": 28.4
+  },
+  {
+   "text": "متفقٌ عليه، واللفظ لمسلم\nالبخاري (6389) · مسلم (2690)",
+   "ref_second_line": true,
+   "spoken": "رواه البخاري ومسلم",
+   "start": 28.44,
+   "end": 30.48
+  },
+  {
+   "text": "وكان راويه أنسٌ إذا أراد أن يدعو،\nدعا بها، أو جعلها في دعائه",
+   "highlight": [
+    "جعلها"
+   ],
+   "start": 30.52,
+   "end": 36.56
+  },
+  {
+   "text": "وأصلُه في كتاب الله، قال تعالى:",
+   "start": 36.6,
+   "end": 39.2
+  },
+  {
+   "text": "﴿وَمِنْهُم مَّن يَقُولُ رَبَّنَآ\nءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً",
+   "style": "quran",
+   "spoken": "ومنهم من يقول ربنا آتنا في الدنيا حسنتن",
+   "start": 39.24,
+   "end": 43.68
+  },
+  {
+   "text": "وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً",
+   "style": "quran",
+   "spoken": "وفي الآخرة حسنتن",
+   "start": 43.72,
+   "end": 45.72
+  },
+  {
+   "text": "وَقِنَا عَذَابَ ٱلنَّارِ﴾\n[البقرة: 201]",
+   "style": "quran",
+   "ref_second_line": true,
+   "spoken": "وقنا عذاب النار",
+   "start": 45.76,
+   "end": 47.92
+  },
+  {
+   "text": "حسنةُ الدنيا: العافيةُ والرزقُ الحلال،\nوالعلمُ النافع، وكلُّ خير",
+   "highlight": [
+    "الدنيا"
+   ],
+   "start": 47.96,
+   "end": 54.08
+  },
+  {
+   "text": "وحسنةُ الآخرة: تيسيرُ الحساب،\nوأعلاها الجنة",
+   "highlight": [
+    "الجنة"
+   ],
+   "start": 54.12,
+   "end": 58.52
+  },
+  {
+   "text": "ثم تختمُه بسؤال النجاة من النار",
+   "highlight": [
+    "النجاة"
+   ],
+   "start": 58.56,
+   "end": 61.64
+  },
+  {
+   "text": "فإذا ضاق وقتُك، أو لم تدرِ بما تدعو،\nفلا تنسَ هذه الكلماتِ الجامعة",
+   "highlight": [
+    "الجامعة"
+   ],
+   "start": 61.68,
+   "end": 67.693
+  },
+  {
+   "text": "احفظ هذا المقطع لترجع إليه وقت حاجتك",
+   "highlight": [
+    "احفظ"
+   ],
+   "start": 67.733,
+   "end": 71.08
+  },
+  {
+   "text": "واجعلْه أكثرَ دعائك",
+   "highlight": [
+    "أكثرَ"
+   ],
+   "start": 71.12,
+   "end": 73.948
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "شروق ذهبي فوق الأفق",
+   "query": "cinematic sunrise horizon golden hour",
+   "alt_queries": [
+    "sunrise sky clouds",
+    "golden sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut",
+   "motion": {
+    "zoom": 0.05
+   }
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 2
+   },
+   "desc": "قطرات ندى على ورقة",
+   "query": "dew drops leaf morning macro",
+   "alt_queries": [
+    "water drop leaf",
+    "morning dew grass"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 3
+   },
+   "desc": "ضباب الصباح فوق وادٍ",
+   "query": "misty valley sunrise",
+   "alt_queries": [
+    "foggy hills morning",
+    "sunrise fog landscape"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 4
+   },
+   "desc": "أقواس رواق مسجد",
+   "query": "mosque arches corridor",
+   "alt_queries": [
+    "mosque architecture",
+    "mosque arches"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 5
+   },
+   "desc": "مئذنة عند الغروب",
+   "query": "minaret silhouette sunset",
+   "alt_queries": [
+    "mosque minaret dusk",
+    "mosque silhouette"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 6
+   },
+   "desc": "فانوس دافئ ليلاً",
+   "query": "lantern warm light night",
+   "alt_queries": [
+    "islamic lantern",
+    "lantern night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 7
+   },
+   "desc": "بحر هادئ عند الغسق",
+   "query": "calm sea dusk",
+   "alt_queries": [
+    "ocean twilight",
+    "sea horizon evening"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 7,
+    "offset": 2.6
+   },
+   "desc": "سماء ليل ونجوم",
+   "query": "starry night sky timelapse",
+   "alt_queries": [
+    "night sky stars",
+    "milky way"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 8
+   },
+   "desc": "غيوم داكنة تتحرك",
+   "query": "dark clouds moving sky",
+   "alt_queries": [
+    "storm clouds timelapse",
+    "dramatic clouds dusk"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 9
+   },
+   "desc": "قبة مسجد ليلاً",
+   "query": "mosque dome night",
+   "alt_queries": [
+    "mosque night",
+    "mosque lights night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 10
+   },
+   "desc": "ثريا داخل مسجد",
+   "query": "mosque interior lamps",
+   "alt_queries": [
+    "mosque chandelier",
+    "mosque interior arches"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 11
+   },
+   "desc": "غيوم فوق جبال",
+   "query": "mountains clouds timelapse",
+   "alt_queries": [
+    "clouds mountains",
+    "mountain peak clouds"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 12
+   },
+   "desc": "بحيرة عند الغروب",
+   "query": "calm lake dusk",
+   "alt_queries": [
+    "lake evening reflection",
+    "lake twilight"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 13
+   },
+   "desc": "شلال في غابة",
+   "query": "waterfall forest",
+   "alt_queries": [
+    "waterfall nature",
+    "river forest"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 14
+   },
+   "desc": "أمواج عند الغسق",
+   "query": "ocean waves dusk slow motion",
+   "alt_queries": [
+    "sea waves evening",
+    "waves shore sunset"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 15
+   },
+   "desc": "حقل قمح ذهبي",
+   "query": "wheat field golden hour",
+   "alt_queries": [
+    "wheat field sunset",
+    "grain field wind"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 15,
+    "offset": 2.6
+   },
+   "desc": "مطر على أوراق خضراء",
+   "query": "rain drops green leaves",
+   "alt_queries": [
+    "rain plants",
+    "rain leaves"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 16
+   },
+   "desc": "أشعة شمس بين الغيوم",
+   "query": "sun rays through clouds",
+   "alt_queries": [
+    "sunbeams sky",
+    "light through clouds"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 17
+   },
+   "desc": "شروق فوق البحر",
+   "query": "sunrise over sea",
+   "alt_queries": [
+    "sea sunrise",
+    "ocean sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 18
+   },
+   "desc": "كثبان رملية عند الغروب",
+   "query": "desert dunes sunset aerial",
+   "alt_queries": [
+    "sand dunes",
+    "desert sunset"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 19
+   },
+   "desc": "غيوم الغروب ببطء",
+   "query": "orange sunset sky clouds",
+   "alt_queries": [
+    "sunset clouds",
+    "evening sky golden"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 20
+   },
+   "desc": "ضوء ذهبي بين الغيوم",
+   "query": "golden light clouds",
+   "alt_queries": [
+    "golden sky",
+    "sunset sky clouds"
+   ],
+   "look": "dawn",
+   "transition": "dissolve",
+   "motion": {
+    "zoom": 0.05
+   }
+  }
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ }
+}
