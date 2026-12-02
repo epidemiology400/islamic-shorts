@@ -1,0 +1,595 @@
+{
+ "slug": "ep09_kalimat_allah_attammat",
+ "title": "إذا نزلت مكاناً… فقل هذه الكلمات",
+ "duration": 67.58,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "75JSsQU5gqeYrT6IVFDv",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Allan – Deep Arabic Narrator)",
+  "script": "إِذَا نَزَلْتَ فِي مَكَانِنْ جَدِيدْ، فَلَا تَنْسَ هَذِهِ الْكَلِمَاتْ.\nفِي بَيْتِكْ، أَوْ فِي سَفَرِكْ، أَوْ فِي فُنْدُقِنْ تَبِيتُ فِيهْ، عَلَّمَنَا النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا نَقُولُهْ.\nكَلِمَاتُهَا قَلِيلَةْ، وَأَثَرُهَا يَبْقَى مَعَكَ مَا دُمْتَ هُنَاكْ.\nعَنْ خَوْلَةَ بِنْتِ حَكِيمِنْ رَضِيَ اللَّهُ عَنْهَا قَالَتْ:\nسَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولْ:\nمَنْ نَزَلَ مَنْزِلَنْ ثُمَّ قَالْ:\nأَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقْ.\nلَمْ يَضُرَّهُ شَيْءُنْ حَتَّى يَرْتَحِلَ مِنْ مَنْزِلِهِ ذَلِكْ.\nرَوَاهُ مُسْلِمْ.\nوَتَأَمَّلْ قَوْلَهُ تَعَالَى:\nقُلْ أَعُوذُ بِرَبِّ الْفَلَقْ.\nمِنْ شَرِّ مَا خَلَقْ.\nفَكَلِمَاتُ اللَّهِ التَّامَّاتْ، كَلِمَاتُهُ الْكَامِلَةُ الَّتِي لَا نَقْصَ فِيهَا.\nوَمِنْ شَرِّ مَا خَلَقْ، تَشْمَلُ كُلَّ مَا فِيهِ أَذَى،\nمِنَ الْإِنْسِ وَالْجِنِّ وَالدَّوَابّ.\nفَأَنْتَ تَسْتَعِيذُ بِاللَّهِ وَحْدَهْ، لَا بِأَحَدِنْ سِوَاهْ.\nفَحَيْثُمَا نَزَلْتْ، اجْعَلْ أَوَّلَ كَلَامِكَ هَذِهِ الْكَلِمَاتْ،\nوَأَقِمْ فِي مَكَانِكَ مُطْمَئِنَّ الْقَلْبْ.\nأَرْسِلْهُ لِشَخْصِنْ تُحِبُّ لَهُ الْخَيْرْ، قَبْلَ سَفَرِهِ الْقَادِمْ.\nفَهِيَ حِصْنُكَ الَّذِي تَحْمِلُهُ مَعَكَ أَيْنَمَا ذَهَبْتْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "قُلها إذا\nنزلت منزلاً",
+  "end": 3.0,
+  "highlight": [
+   "منزلاً"
+  ]
+ },
+ "badges": [
+  {
+   "text": "رواه مسلم",
+   "cues": [
+    6,
+    10
+   ]
+  },
+  {
+   "text": "سورة الفلق: 1 و 2",
+   "cues": [
+    12,
+    13
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811
+ ],
+ "cues": [
+  {
+   "text": "إذا نزلت في مكان جديد،\nفلا تنسَ هذه الكلمات",
+   "highlight": [
+    "الكلمات"
+   ],
+   "spoken": "إذا نزلت في مكانن جديد فلا تنس هذه الكلمات",
+   "start": 0.0,
+   "end": 4.0
+  },
+  {
+   "text": "في بيتك، أو في سفرك،\nأو في فندقٍ تبيت فيه",
+   "highlight": [
+    "سفرك"
+   ],
+   "spoken": "في بيتك أو في سفرك أو في فندقن تبيت فيه",
+   "start": 4.04,
+   "end": 7.6
+  },
+  {
+   "text": "علّمنا النبي ﷺ ما نقوله",
+   "highlight": [
+    "علّمنا"
+   ],
+   "start": 7.64,
+   "end": 10.92
+  },
+  {
+   "text": "كلماتها قليلة،\nوأثرها يبقى معك ما دمت هناك",
+   "highlight": [
+    "يبقى"
+   ],
+   "start": 10.96,
+   "end": 15.6
+  },
+  {
+   "text": "عن خولة بنت حكيم رضي الله عنها قالت:",
+   "spoken": "عن خولة بنت حكيمن رضي الله عنها قالت",
+   "start": 15.64,
+   "end": 18.6
+  },
+  {
+   "text": "سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ:",
+   "style": "hadith",
+   "start": 18.64,
+   "end": 21.987
+  },
+  {
+   "text": "«مَنْ نَزَلَ مَنْزِلًا ثُمَّ قَالَ:",
+   "style": "hadith",
+   "spoken": "من نزل منزلن ثم قال",
+   "start": 22.027,
+   "end": 24.2
+  },
+  {
+   "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ\nمِنْ شَرِّ مَا خَلَقَ،",
+   "style": "hadith",
+   "highlight": [
+    "التَّامَّاتِ"
+   ],
+   "start": 24.24,
+   "end": 27.827
+  },
+  {
+   "text": "لَمْ يَضُرَّهُ شَيْءٌ حَتَّى\nيَرْتَحِلَ مِنْ مَنْزِلِهِ ذَلِكَ»",
+   "style": "hadith",
+   "spoken": "لم يضره شيءن حتى يرتحل من منزله ذلك",
+   "start": 27.867,
+   "end": 31.827
+  },
+  {
+   "text": "رواه مسلم\nصحيح مسلم (2708)",
+   "spoken": "رواه مسلم",
+   "ref_second_line": true,
+   "start": 31.867,
+   "end": 32.813
+  },
+  {
+   "text": "وتأمّل قوله تعالى:",
+   "highlight": [
+    "وتأمّل"
+   ],
+   "start": 32.853,
+   "end": 34.413
+  },
+  {
+   "text": "﴿قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+   "style": "quran",
+   "start": 34.453,
+   "end": 36.253
+  },
+  {
+   "text": "مِن شَرِّ مَا خَلَقَ﴾\n[الفلق: 1 و 2]",
+   "style": "quran",
+   "spoken": "من شر ما خلق",
+   "ref_second_line": true,
+   "start": 36.293,
+   "end": 37.8
+  },
+  {
+   "text": "فكلمات الله التامّات:\nكلماته الكاملة التي لا نقص فيها",
+   "highlight": [
+    "الكاملة"
+   ],
+   "start": 37.84,
+   "end": 42.64
+  },
+  {
+   "text": "ومن شرّ ما خلق:\nتشمل كل ما فيه أذى",
+   "highlight": [
+    "أذى"
+   ],
+   "start": 42.68,
+   "end": 45.84
+  },
+  {
+   "text": "من الإنس والجن والدوابّ",
+   "highlight": [],
+   "start": 45.88,
+   "end": 48.08
+  },
+  {
+   "text": "فأنت تستعيذ بالله وحده،\nلا بأحدٍ سواه",
+   "highlight": [
+    "وحده"
+   ],
+   "spoken": "فأنت تستعيذ بالله وحده لا بأحدن سواه",
+   "start": 48.12,
+   "end": 51.64
+  },
+  {
+   "text": "فحيثما نزلت، اجعل أول كلامك\nهذه الكلمات",
+   "highlight": [
+    "أول"
+   ],
+   "start": 51.68,
+   "end": 56.0
+  },
+  {
+   "text": "وأقم في مكانك مطمئنَّ القلب",
+   "highlight": [
+    "مطمئنَّ"
+   ],
+   "start": 56.04,
+   "end": 58.78
+  },
+  {
+   "text": "أرسله لشخص تحب له الخير،\nقبل سفره القادم",
+   "highlight": [
+    "أرسله"
+   ],
+   "spoken": "أرسله لشخصن تحب له الخير قبل سفره القادم",
+   "start": 58.82,
+   "end": 62.64
+  },
+  {
+   "text": "فهي حصنك الذي تحمله معك\nأينما ذهبت",
+   "highlight": [
+    "حصنك"
+   ],
+   "start": 62.68,
+   "end": 67.147
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "طريق من الجو عند الساعة الذهبية",
+   "query": "cinematic road aerial golden hour",
+   "alt_queries": [
+    "empty road sunset aerial",
+    "highway sunrise drone"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 2.6
+   },
+   "desc": "بيت بأضواء دافئة عند الغسق",
+   "query": "cabin warm lights dusk",
+   "alt_queries": [
+    "house lights twilight",
+    "village at dusk"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 2
+   },
+   "desc": "نافذة بيت بضوء دافئ",
+   "query": "warm light window evening house",
+   "alt_queries": [
+    "cozy window light",
+    "house window night warm"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 2,
+    "offset": 2.4
+   },
+   "desc": "طريق خالٍ نحو الأفق عند الغروب",
+   "query": "empty road horizon sunset",
+   "alt_queries": [
+    "long straight road sunset",
+    "desert road golden hour"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 3
+   },
+   "desc": "قبة مسجد عند الغروب",
+   "query": "mosque dome golden hour",
+   "alt_queries": [
+    "mosque sunset",
+    "mosque minaret golden light"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 4
+   },
+   "desc": "فانوس بضوء دافئ",
+   "query": "lantern warm light night",
+   "alt_queries": [
+    "candle lantern glow",
+    "old lantern light"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 5
+   },
+   "desc": "قافلة إبل في الصحراء عند الغروب",
+   "query": "camel caravan desert sunset silhouette",
+   "alt_queries": [
+    "camels desert sunset",
+    "desert dunes sunset"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 6
+   },
+   "desc": "أقواس مسجد بإضاءة هادئة",
+   "query": "mosque arches light",
+   "alt_queries": [
+    "mosque interior arches",
+    "mosque corridor"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 7
+   },
+   "desc": "مخيم في الصحراء ليلاً",
+   "query": "desert camp night stars",
+   "alt_queries": [
+    "tent night stars",
+    "campfire desert night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 8
+   },
+   "desc": "سماء نجوم ليلاً",
+   "query": "starry night sky timelapse",
+   "alt_queries": [
+    "milky way timelapse",
+    "night sky stars"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 9
+   },
+   "desc": "قمر فوق بحيرة هادئة",
+   "query": "full moon over calm lake",
+   "alt_queries": [
+    "moonlight lake night",
+    "moon reflection water"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 10
+   },
+   "desc": "مئذنة عند الغسق",
+   "query": "minaret silhouette dusk",
+   "alt_queries": [
+    "mosque minaret dusk",
+    "mosque twilight"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 11
+   },
+   "desc": "أول ضوء الفجر على الأفق",
+   "query": "cinematic dawn first light horizon timelapse",
+   "alt_queries": [
+    "sunrise horizon timelapse",
+    "daybreak sky"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 12
+   },
+   "desc": "انفلاق الصبح فوق الجبال",
+   "query": "sunrise over mountains timelapse",
+   "alt_queries": [
+    "mountain sunrise clouds",
+    "dawn mountains"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 13
+   },
+   "desc": "بحر هادئ عند الفجر",
+   "query": "calm sea dawn",
+   "alt_queries": [
+    "ocean sunrise calm",
+    "sea horizon morning"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 14
+   },
+   "desc": "أشعة شمس بين الغيوم",
+   "query": "sun rays through clouds",
+   "alt_queries": [
+    "god rays clouds",
+    "sunbeams sky"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 15
+   },
+   "desc": "غابة في ضباب الصباح",
+   "query": "forest morning mist",
+   "alt_queries": [
+    "misty forest sunrise",
+    "fog trees morning"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 16
+   },
+   "desc": "أمواج على صخور بالحركة البطيئة",
+   "query": "waves rocks slow motion",
+   "alt_queries": [
+    "sea waves rocks",
+    "ocean waves shore"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 17
+   },
+   "desc": "ضوء في مسجد",
+   "query": "mosque interior light",
+   "alt_queries": [
+    "mosque chandelier",
+    "mosque prayer hall"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 18
+   },
+   "desc": "طريق بين الجبال من الجو",
+   "query": "mountain road aerial",
+   "alt_queries": [
+    "winding road mountains drone",
+    "road valley aerial"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 19
+   },
+   "desc": "بحيرة هادئة بانعكاس الصباح",
+   "query": "calm lake reflection morning",
+   "alt_queries": [
+    "lake mountains reflection",
+    "still water sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 20
+   },
+   "desc": "غيوم من نافذة طائرة",
+   "query": "airplane window clouds sunset",
+   "alt_queries": [
+    "flying above clouds sunset",
+    "clouds aerial golden"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s23",
+   "at": {
+    "cue": 21
+   },
+   "desc": "سماء ذهبية عند الغروب",
+   "query": "golden sunset sky clouds",
+   "alt_queries": [
+    "orange sunset clouds",
+    "sunset sky timelapse"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  }
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ }
+}
