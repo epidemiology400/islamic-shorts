@@ -1,0 +1,630 @@
+{
+ "slug": "ep12_hasbunallah",
+ "title": "حسبنا الله ونعم الوكيل… كلمة قالها إبراهيم في النار",
+ "duration": 79.1,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "75JSsQU5gqeYrT6IVFDv",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Allan – Deep Arabic Narrator)",
+  "script": "كَلِمَةْ وَاحِدَةْ، قَالَهَا نَبِيَّانِ كَرِيمَانِ فِي مَوْقِفَيْنِ عَصِيبَيْنْ.\nأَحَدُهُمَا فِي النَّارْ، وَالْآخَرُ حِينَ خُوِّفَ بِجُمُوعِ الْأَعْدَاءْ.\nوَفِي الْقُرْآنِ مَا حَدَثَ لِمَنْ قَالَهَا.\nفَاحْفَظْهَا، فَقَدْ تَحْتَاجُهَا يَوْمَ يَشْتَدُّ عَلَيْكَ الْخَوْفْ.\nقَالَ ابْنُ عَبَّاسْ، رَضِيَ اللَّهُ عَنْهُمَا:\nحَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلْ،\nقَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ حِينَ أُلْقِيَ فِي النَّارْ،\nوَقَالَهَا مُحَمَّدُنْ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِينَ قَالُوا:\nإِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ، فَزَادَهُمْ إِيمَانَنْ\nوَقَالُوا حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلْ.\nرَوَاهُ الْبُخَارِيّْ.\nوَفِي الْآيَةِ الَّتِي بَعْدَهَا:\nفَانْقَلَبُوا بِنِعْمَتِنْ مِنَ اللَّهِ وَفَضْلِنْ لَمْ يَمْسَسْهُمْ سُوءُنْ\nوَاتَّبَعُوا رِضْوَانَ اللَّهْ.\nحَسْبُنَا اللَّهْ، أَيْ: كَافِينَا اللَّهْ،\nوَالْوَكِيلُ: الَّذِي يَتَوَلَّى أَمْرَ مَنْ تَوَكَّلَ عَلَيْهْ.\nخَوَّفُوهُمْ بِالنَّاسْ، فَزَادَهُمْ ذَلِكَ إِيمَانَا.\nوَلَمْ يَقْعُدُوا، بَلْ خَرَجُوا مُتَوَكِّلِينَ عَلَى اللَّهْ،\nفَالتَّوَكُّلُ لَا يَعْنِي تَرْكَ الْأَسْبَابْ.\nفَإِذَا خِفْتَ، أَوْ ضَاقَتْ بِكَ الْأَسْبَابْ، فَقُلْهَا بِيَقِينْ: حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "كلمة قالها\nنبيّان",
+  "end": 3.0,
+  "highlight": [
+   "نبيّان"
+  ]
+ },
+ "badges": [
+  {
+   "text": "رواه البخاري",
+   "cues": [
+    5,
+    8
+   ]
+  },
+  {
+   "text": "سورة آل عمران: 173",
+   "cues": [
+    9,
+    11
+   ]
+  },
+  {
+   "text": "سورة آل عمران: 174",
+   "cues": [
+    13,
+    14
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "كلمة واحدة، قالها نبيّان كريمان\nفي موقفين عصيبين",
+   "highlight": [
+    "نبيّان"
+   ],
+   "start": 0.0,
+   "end": 5.2
+  },
+  {
+   "text": "أحدهما في النار،\nوالآخر حين خُوّف بجموع الأعداء",
+   "highlight": [
+    "النار"
+   ],
+   "start": 5.24,
+   "end": 9.52
+  },
+  {
+   "text": "وفي القرآن ما حدث لمن قالها",
+   "highlight": [
+    "القرآن"
+   ],
+   "start": 9.56,
+   "end": 11.84
+  },
+  {
+   "text": "فاحفظها، فقد تحتاجها\nيوم يشتد عليك الخوف",
+   "highlight": [
+    "فاحفظها"
+   ],
+   "start": 11.88,
+   "end": 16.24
+  },
+  {
+   "text": "قال ابن عباس رضي الله عنهما:",
+   "highlight": [],
+   "start": 16.28,
+   "end": 18.64
+  },
+  {
+   "text": "«حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ»",
+   "highlight": [
+    "حَسْبُنَا"
+   ],
+   "style": "hadith",
+   "start": 18.68,
+   "end": 20.8
+  },
+  {
+   "text": "قَالَهَا إِبْرَاهِيمُ عَلَيْهِ السَّلاَمُ\nحِينَ أُلْقِيَ فِي النَّارِ،",
+   "style": "hadith",
+   "start": 20.84,
+   "end": 24.24
+  },
+  {
+   "text": "وَقَالَهَا مُحَمَّدٌ ﷺ\nحِينَ قَالُوا:",
+   "style": "hadith",
+   "spoken": "وقالها محمدن صلى الله عليه وسلم حين قالوا",
+   "start": 24.28,
+   "end": 28.48
+  },
+  {
+   "text": "﴿إِنَّ ٱلنَّاسَ قَدْ جَمَعُوا۟ لَكُمْ\nفَٱخْشَوْهُمْ فَزَادَهُمْ إِيمَـٰنًا",
+   "style": "quran",
+   "spoken": "ان الناس قد جمعوا لكم فاخشوهم فزادهم ايمانن",
+   "start": 28.52,
+   "end": 32.74
+  },
+  {
+   "text": "وَقَالُوا۟ حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ﴾\n[آل عمران: 173]",
+   "highlight": [
+    "حَسْبُنَا"
+   ],
+   "style": "quran",
+   "spoken": "وقالوا حسبنا الله ونعم الوكيل",
+   "ref_second_line": true,
+   "start": 32.78,
+   "end": 35.84
+  },
+  {
+   "text": "رواه البخاري\nصحيح البخاري (4563)",
+   "spoken": "رواه البخاري",
+   "ref_second_line": true,
+   "start": 35.88,
+   "end": 37.44
+  },
+  {
+   "text": "وفي الآية التي بعدها:",
+   "highlight": [
+    "بعدها"
+   ],
+   "start": 37.48,
+   "end": 39.2
+  },
+  {
+   "text": "﴿فَٱنقَلَبُوا۟ بِنِعْمَةٍ مِّنَ ٱللَّهِ\nوَفَضْلٍ لَّمْ يَمْسَسْهُمْ سُوٓءٌ",
+   "style": "quran",
+   "spoken": "فانقلبوا بنعمتن من الله وفضلن لم يمسسهم سوءن",
+   "start": 39.24,
+   "end": 43.76
+  },
+  {
+   "text": "وَٱتَّبَعُوا۟ رِضْوَٰنَ ٱللَّهِ﴾\n[آل عمران: 174]",
+   "highlight": [
+    "رِضْوَٰنَ"
+   ],
+   "style": "quran",
+   "spoken": "واتبعوا رضوان الله",
+   "ref_second_line": true,
+   "start": 43.8,
+   "end": 46.08
+  },
+  {
+   "text": "حسبنا الله، أي: كافينا الله",
+   "highlight": [
+    "كافينا"
+   ],
+   "start": 46.12,
+   "end": 48.88
+  },
+  {
+   "text": "والوكيل: الذي يتولى\nأمر من توكّل عليه",
+   "highlight": [
+    "الوكيل"
+   ],
+   "start": 48.92,
+   "end": 52.88
+  },
+  {
+   "text": "خوّفوهم بالناس،\nفزادهم ذلك إيمانا",
+   "highlight": [
+    "إيمانا"
+   ],
+   "start": 52.92,
+   "end": 56.16
+  },
+  {
+   "text": "ولم يقعدوا،\nبل خرجوا متوكلين على الله",
+   "highlight": [
+    "متوكلين"
+   ],
+   "start": 56.2,
+   "end": 59.68
+  },
+  {
+   "text": "فالتوكل لا يعني ترك الأسباب",
+   "highlight": [
+    "الأسباب"
+   ],
+   "start": 59.72,
+   "end": 62.08
+  },
+  {
+   "text": "فإذا خفت، أو ضاقت بك الأسباب،\nفقلها بيقين: حسبنا الله ونعم الوكيل",
+   "highlight": [
+    "بيقين"
+   ],
+   "start": 62.12,
+   "end": 68.401
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 68.441,
+   "end": 72.961
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 73.001,
+   "end": 78.707
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "جمر ونار في ظلام",
+   "query": "fire flames dark slow motion",
+   "alt_queries": [
+    "burning embers close up",
+    "bonfire flames night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 2
+   },
+   "desc": "غيوم متحركة في السماء",
+   "query": "dark clouds moving sky",
+   "alt_queries": [
+    "storm clouds sky",
+    "gray clouds timelapse"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 3
+   },
+   "desc": "شمس خلف الغيوم",
+   "query": "sun rays through clouds",
+   "alt_queries": [
+    "sunbeams clouds",
+    "light rays sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 4
+   },
+   "desc": "قمر خلف أغصان في الليل",
+   "query": "clouds moon night timelapse",
+   "alt_queries": [
+    "dark night clouds",
+    "night sky clouds"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 5
+   },
+   "desc": "مسجد عند الغسق",
+   "query": "mosque dusk silhouette",
+   "alt_queries": [
+    "mosque twilight",
+    "minaret blue hour"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 6
+   },
+   "desc": "نجوم فوق جبال",
+   "query": "starry night sky mountains",
+   "alt_queries": [
+    "milky way timelapse",
+    "night sky stars"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 7
+   },
+   "desc": "لهب نار مشتعلة",
+   "query": "glowing embers dark",
+   "alt_queries": [
+    "embers fire close up",
+    "charcoal embers glowing"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 8
+   },
+   "desc": "صحراء وجبال عند الغروب",
+   "query": "sand dunes night",
+   "alt_queries": [
+    "desert dusk dunes",
+    "desert twilight"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 9
+   },
+   "desc": "كثبان رملية (شخص بعيد من الخلف)",
+   "query": "sand dunes wind cinematic",
+   "alt_queries": [
+    "desert dunes aerial",
+    "desert sand blowing"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 10
+   },
+   "desc": "مئذنة مضاءة تحت النجوم",
+   "query": "mosque night",
+   "alt_queries": [
+    "mosque minaret night",
+    "illuminated mosque"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 11
+   },
+   "desc": "قمر بين الغيوم",
+   "query": "full moon clouds night",
+   "alt_queries": [
+    "moon night sky",
+    "moonlight clouds"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 12
+   },
+   "desc": "قمة جبل عند الغسق",
+   "query": "dawn horizon timelapse",
+   "alt_queries": [
+    "sunrise horizon",
+    "first light dawn"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 13
+   },
+   "desc": "سهول تحت غيوم الغروب",
+   "query": "golden sunrise mountains aerial",
+   "alt_queries": [
+    "sunrise mountain valley",
+    "sunrise over hills"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 14
+   },
+   "desc": "موج ذهبي على الرمل",
+   "query": "green valley morning light aerial",
+   "alt_queries": [
+    "green hills sunrise",
+    "meadow morning sun"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 15
+   },
+   "desc": "نهر وأشجار عند الغروب",
+   "query": "mosque aerial sunrise",
+   "alt_queries": [
+    "mosque dome aerial",
+    "mosque morning"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 16
+   },
+   "desc": "أروقة مسجد بظلال طويلة",
+   "query": "mosque interior",
+   "alt_queries": [
+    "islamic architecture",
+    "mosque courtyard"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 17
+   },
+   "desc": "غيوم بيضاء في سماء زرقاء",
+   "query": "clouds clearing blue sky timelapse",
+   "alt_queries": [
+    "after storm sky",
+    "sky clearing sunlight"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 18
+   },
+   "desc": "طريق بين التلال من الجو",
+   "query": "desert road aerial",
+   "alt_queries": [
+    "empty road desert",
+    "road through mountains aerial"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 19
+   },
+   "desc": "سنابل قمح",
+   "query": "hands wheat harvest",
+   "alt_queries": [
+    "farmer hands wheat",
+    "hand touching wheat"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 20
+   },
+   "desc": "شجرة وشمس عند الغروب",
+   "query": "sunrise clouds golden",
+   "alt_queries": [
+    "sun rays clouds golden hour",
+    "golden sky clouds"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 21
+   },
+   "desc": "بحر هادئ عند الغروب",
+   "query": "calm sea sunset",
+   "alt_queries": [
+    "ocean sunset calm",
+    "sea golden hour"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 22
+   },
+   "desc": "بحر تحت غيوم الغروب",
+   "query": "mosque silhouette sunset",
+   "alt_queries": [
+    "minaret sunset",
+    "mosque golden hour"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  }
+ ]
+}
