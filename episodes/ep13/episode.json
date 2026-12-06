@@ -1,0 +1,579 @@
+{
+ "slug": "ep13_hamm_hazan",
+ "title": "ثمانية أمور… كان النبي ﷺ يُكثر الاستعاذة منها",
+ "duration": 75.26,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "75JSsQU5gqeYrT6IVFDv",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Allan – Deep Arabic Narrator)",
+  "script": "ثَمَانِيَةُ أُمُورْ، كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُكْثِرُ الِاسْتِعَاذَةَ مِنْهَا.\nكُلُّهَا تُثْقِلُ الْقَلْبَ، أَوْ تُقْعِدُ عَنِ الْعَمَلْ.\nفَاحْفَظْ هَذَا الدُّعَاءْ، فَهُوَ لِكُلِّ قَلْبِنْ مُثْقَلْ.\nكَانَ أَنَسُ بْنُ مَالِكِنْ رَضِيَ اللَّهُ عَنْهُ يَخْدُمُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ،\nفَكَانَ يَسْمَعُهُ يُكْثِرُ أَنْ يَقُولْ:\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنْ،\nوَالْعَجْزِ وَالْكَسَلْ، وَالْبُخْلِ وَالْجُبْنْ،\nوَضَلَعِ الدَّيْنْ، وَغَلَبَةِ الرِّجَالْ.\nرَوَاهُ الْبُخَارِيّْ.\nوَتَأَمَّلْ كَيْفَ جَاءَتْ أَزْوَاجَا، كُلُّ اثْنَيْنِ مِنْهَا مُتَقَارِبَانْ.\nالْهَمُّ: الْقَلَقُ مِمَّا سَيَأْتِي، وَالْحَزَنُ: الْأَلَمُ عَلَى مَا مَضَى.\nوَالْعَجْزُ: أَلَّا تَقْدِرْ، وَالْكَسَلُ: أَنْ تَقْدِرَ ثُمَّ لَا تَفْعَلْ.\nوَالْبُخْلُ: الشُّحُّ بِالْمَالْ، وَالْجُبْنُ: ضَعْفُ الْقَلْبِ عَنِ الْإِقْدَامْ.\nوَضَلَعُ الدَّيْنِ: ثِقَلُهُ حَتَّى يَمِيلَ بِصَاحِبِهْ،\nوَغَلَبَةُ الرِّجَالِ: قَهْرُهُمْ وَتَسَلُّطُهُمْ بِغَيْرِ حَقّْ.\nفَإِذَا أَثْقَلَكَ الْهَمّْ، فَلَا تَحْمِلْهُ وَحْدَكْ،\nوَادْعُ بِمَا كَانَ يَدْعُو بِهِ نَبِيُّكَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "ثمانية أمور\nاستعاذ منها",
+  "end": 3.0,
+  "highlight": [
+   "ثمانية"
+  ]
+ },
+ "badges": [
+  {
+   "text": "رواه البخاري",
+   "cues": [
+    6,
+    9
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912,
+  283431,
+  220161,
+  131292,
+  372041,
+  153874,
+  26771,
+  134296,
+  191441,
+  220356,
+  212404,
+  232419,
+  276646
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "ثمانية أمور، كان النبي ﷺ\nيُكثر الاستعاذة منها",
+   "highlight": [
+    "ثمانية"
+   ],
+   "start": 0.0,
+   "end": 5.28
+  },
+  {
+   "text": "كلها تُثقل القلب،\nأو تُقعد عن العمل",
+   "highlight": [
+    "القلب"
+   ],
+   "start": 5.32,
+   "end": 8.56
+  },
+  {
+   "text": "فاحفظ هذا الدعاء،\nفهو لكل قلب مُثقل",
+   "highlight": [
+    "فاحفظ"
+   ],
+   "spoken": "فاحفظ هذا الدعاء فهو لكل قلبن مثقل",
+   "start": 8.6,
+   "end": 12.0
+  },
+  {
+   "text": "كان أنس بن مالك رضي الله عنه\nيخدم النبي ﷺ",
+   "highlight": [
+    "أنس"
+   ],
+   "spoken": "كان انس بن مالكن رضي الله عنه يخدم النبي صلى الله عليه وسلم",
+   "start": 12.04,
+   "end": 16.801
+  },
+  {
+   "text": "فكان يسمعه يُكثر أن يقول:",
+   "highlight": [
+    "يُكثر"
+   ],
+   "start": 16.841,
+   "end": 19.145
+  },
+  {
+   "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ\nمِنَ الْهَمِّ وَالْحَزَنِ،",
+   "style": "hadith",
+   "highlight": [
+    "الْهَمِّ"
+   ],
+   "start": 19.185,
+   "end": 22.105
+  },
+  {
+   "text": "وَالْعَجْزِ وَالْكَسَلِ،\nوَالْبُخْلِ وَالْجُبْنِ،",
+   "style": "hadith",
+   "start": 22.145,
+   "end": 25.081
+  },
+  {
+   "text": "وَضَلَعِ الدَّيْنِ،\nوَغَلَبَةِ الرِّجَالِ",
+   "style": "hadith",
+   "start": 25.121,
+   "end": 27.401
+  },
+  {
+   "text": "رواه البخاري\nصحيح البخاري (6363)",
+   "spoken": "رواه البخاري",
+   "ref_second_line": true,
+   "start": 27.441,
+   "end": 28.721
+  },
+  {
+   "text": "وتأمّل كيف جاءت أزواجاً،\nكل اثنين منها متقاربان",
+   "highlight": [
+    "أزواجاً"
+   ],
+   "spoken": "وتامل كيف جاءت ازواجا كل اثنين منها متقاربان",
+   "start": 28.761,
+   "end": 33.001
+  },
+  {
+   "text": "الهمّ: القلق مما سيأتي،\nوالحزن: الألم على ما مضى",
+   "highlight": [
+    "الهمّ"
+   ],
+   "start": 33.041,
+   "end": 38.581
+  },
+  {
+   "text": "والعجز: ألّا تقدر،\nوالكسل: أن تقدر ثم لا تفعل",
+   "highlight": [
+    "الكسل"
+   ],
+   "start": 38.621,
+   "end": 43.861
+  },
+  {
+   "text": "والبخل: الشحّ بالمال،\nوالجبن: ضعف القلب عن الإقدام",
+   "highlight": [
+    "الجبن"
+   ],
+   "start": 43.901,
+   "end": 49.241
+  },
+  {
+   "text": "وضلع الدين: ثقله\nحتى يميل بصاحبه",
+   "highlight": [
+    "الدين"
+   ],
+   "start": 49.281,
+   "end": 53.041
+  },
+  {
+   "text": "وغلبة الرجال:\nقهرهم وتسلّطهم بغير حق",
+   "highlight": [
+    "قهرهم"
+   ],
+   "start": 53.081,
+   "end": 56.881
+  },
+  {
+   "text": "فإذا أثقلك الهمّ،\nفلا تحمله وحدك",
+   "highlight": [
+    "وحدك"
+   ],
+   "start": 56.921,
+   "end": 60.221
+  },
+  {
+   "text": "وادعُ بما كان يدعو به\nنبيّك ﷺ",
+   "highlight": [
+    "وادعُ"
+   ],
+   "spoken": "وادع بما كان يدعو به نبيك صلى الله عليه وسلم",
+   "start": 60.261,
+   "end": 64.081
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 64.121,
+   "end": 68.961
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 69.001,
+   "end": 74.846
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "مطر على زجاج نافذة ليلاً",
+   "query": "raindrops on window glass",
+   "alt_queries": [
+    "rain drops window",
+    "rain on glass night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 2.6
+   },
+   "desc": "جبل تحت سماء الساعة الزرقاء",
+   "query": "dark storm clouds timelapse",
+   "alt_queries": [
+    "gray clouds moving sky",
+    "overcast sky timelapse"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 2
+   },
+   "desc": "جبال وغيوم وغابة",
+   "query": "foggy forest cinematic",
+   "alt_queries": [
+    "misty forest morning",
+    "fog trees aerial"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 3
+   },
+   "desc": "مسجد عند الغسق",
+   "query": "mosque dusk silhouette",
+   "alt_queries": [
+    "mosque twilight",
+    "minaret blue hour"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 4
+   },
+   "desc": "كثبان رملية من الجو (شخص بعيد من الخلف)",
+   "query": "desert dunes wind cinematic",
+   "alt_queries": [
+    "sand dunes aerial",
+    "desert sand blowing"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 5
+   },
+   "desc": "بحر من الغيوم والشمس",
+   "query": "sand dunes dusk aerial",
+   "alt_queries": [
+    "desert dunes twilight",
+    "desert night dunes"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 6
+   },
+   "desc": "قمر مكتمل بين الغيوم",
+   "query": "minaret night stars",
+   "alt_queries": [
+    "mosque dome night",
+    "mosque minaret night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 7
+   },
+   "desc": "نجوم فوق جبل",
+   "query": "stars night sky timelapse",
+   "alt_queries": [
+    "milky way night",
+    "starry sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 8
+   },
+   "desc": "قمر خلف غيمة مضاءة",
+   "query": "full moon clouds night",
+   "alt_queries": [
+    "moon night sky",
+    "moonlight clouds"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 9
+   },
+   "desc": "مئذنة مضاءة تحت النجوم",
+   "query": "mosque interior lamps",
+   "alt_queries": [
+    "mosque interior",
+    "islamic architecture lamps"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 11
+   },
+   "desc": "قطرات مطر على الماء",
+   "query": "rain drops puddle slow motion",
+   "alt_queries": [
+    "raindrops water surface",
+    "rain lake"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 12
+   },
+   "desc": "جبل يلفه الضباب",
+   "query": "fog mountains sunrise aerial",
+   "alt_queries": [
+    "misty mountains morning",
+    "sunrise fog valley"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 13
+   },
+   "desc": "شلال وجدول في غابة",
+   "query": "forest stream golden hour",
+   "alt_queries": [
+    "river stream forest",
+    "creek sunlight"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 14
+   },
+   "desc": "أمواج على صخور",
+   "query": "ocean waves slow motion",
+   "alt_queries": [
+    "sea waves rocks",
+    "waves crashing cinematic"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 15
+   },
+   "desc": "غيوم فوق جبال عند الغروب",
+   "query": "clouds over mountains timelapse",
+   "alt_queries": [
+    "mountain clouds aerial",
+    "mountain peaks clouds"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 16
+   },
+   "desc": "رجل يمشي وحيداً من الخلف عند الغروب",
+   "query": "man walking alone sunset back view",
+   "alt_queries": [
+    "man silhouette walking sunset",
+    "lonely man field sunset"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 17
+   },
+   "desc": "قباب مسجد من الجو",
+   "query": "muslim prayer hands",
+   "alt_queries": [
+    "dua hands",
+    "hands raised prayer sky"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 17,
+    "offset": 2.2
+   },
+   "desc": "شجرة والشمس تغرب خلف جبل",
+   "query": "sunrise clouds golden",
+   "alt_queries": [
+    "sun rays clouds golden hour",
+    "golden sky clouds"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 18
+   },
+   "desc": "غروب فوق البحر",
+   "query": "mosque silhouette sunset",
+   "alt_queries": [
+    "minaret sunset",
+    "mosque golden hour"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 19
+   },
+   "desc": "شمس تغرب فوق الموج",
+   "query": "calm sea sunset",
+   "alt_queries": [
+    "ocean sunset calm",
+    "sea golden hour"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  }
+ ]
+}
