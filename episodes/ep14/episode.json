@@ -1,0 +1,632 @@
+{
+ "slug": "ep14_fadhkuruni",
+ "title": "فاذكروني أذكركم… حين تذكر الله يذكرك",
+ "duration": 78.68,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "75JSsQU5gqeYrT6IVFDv",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Allan – Deep Arabic Narrator)",
+  "script": "حِينَ تَذْكُرُ اللَّهْ، هَلْ تَعْلَمُ مَنْ يَذْكُرُكْ؟\nفِي الْقُرْآنِ كَلِمَتَانِ لَوْ فَهِمْتَهُمَا، لَتَغَيَّرَ شُعُورُكَ وَأَنْتَ تَذْكُرُ رَبَّكْ.\nقَالَ اللَّهُ تَعَالَى:\nفَاذْكُرُونِي أَذْكُرْكُمْ،\nوَاشْكُرُوا لِي وَلَا تَكْفُرُونْ.\nأَنْتَ تَذْكُرُهُ بِلِسَانِكَ الضَّعِيفْ، فَيَذْكُرُكَ هُوَ، رَبُّ الْعَالَمِينْ.\nوَفِي الْحَدِيثِ الْقُدْسِيّْ، قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ:\nيَقُولُ اللَّهُ تَعَالَى: أَنَا عِنْدَ ظَنِّ عَبْدِي بِي،\nوَأَنَا مَعَهُ إِذَا ذَكَرَنِي،\nفَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي،\nوَإِنْ ذَكَرَنِي فِي مَلَإِنْ ذَكَرْتُهُ فِي مَلَإِنْ خَيْرِنْ مِنْهُمْ.\nرَوَاهُ الْبُخَارِيُّ وَمُسْلِمْ.\nفَإِنْ ذَكَرْتَهُ وَحْدَكَ فِي خَلْوَتِكْ، ذَكَرَكَ فِي نَفْسِهْ،\nوَإِنْ ذَكَرْتَهُ بَيْنَ النَّاسْ، ذَكَرَكَ فِي جَمْعِنْ خَيْرِنْ مِنْهُمْ.\nوَهُوَ مَعَكَ مَا دُمْتَ تَذْكُرُهْ، بِعَوْنِهِ وَتَوْفِيقِهِ وَهِدَايَتِهْ.\nوَهُوَ عِنْدَ ظَنِّكَ بِهْ، فَأَحْسِنِ الظَّنَّ بِرَبِّكْ، مَعَ الْعَمَلِ الصَّالِحْ.\nفَلَا تَسْتَصْغِرْ ذِكْرَكَ أَبَدَا، وَلَوْ كَانَ كَلِمَتَنْ فِي الطَّرِيقْ،\nفَمَنْ ذَكَرَ اللَّهَ ذَكَرَهُ اللَّهْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "تذكره أنت\nفيذكرك هو",
+  "end": 3.0,
+  "highlight": [
+   "فيذكرك"
+  ]
+ },
+ "badges": [
+  {
+   "text": "سورة البقرة: 152",
+   "cues": [
+    4,
+    5
+   ]
+  },
+  {
+   "text": "رواه البخاري ومسلم",
+   "cues": [
+    8,
+    12
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912,
+  283431,
+  220161,
+  131292,
+  372041,
+  153874,
+  26771,
+  134296,
+  191441,
+  220356,
+  212404,
+  232419,
+  276646,
+  206272,
+  186405,
+  112429,
+  18390,
+  216058,
+  126924,
+  266428,
+  11721,
+  110714
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "حين تذكر الله،\nهل تعلم من يذكرك؟",
+   "highlight": [
+    "يذكرك؟"
+   ],
+   "start": 0.0,
+   "end": 3.274
+  },
+  {
+   "text": "في القرآن كلمتان لو فهمتهما،\nلتغيّر شعورك وأنت تذكر ربك",
+   "highlight": [
+    "كلمتان"
+   ],
+   "start": 3.314,
+   "end": 8.784
+  },
+  {
+   "text": "قال الله تعالى:",
+   "highlight": [],
+   "start": 8.824,
+   "end": 10.038
+  },
+  {
+   "text": "﴿فَٱذْكُرُونِىٓ أَذْكُرْكُمْ",
+   "style": "quran",
+   "highlight": [
+    "أَذْكُرْكُمْ"
+   ],
+   "spoken": "فاذكروني اذكركم",
+   "start": 10.078,
+   "end": 11.901
+  },
+  {
+   "text": "وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ﴾\n[البقرة: 152]",
+   "style": "quran",
+   "spoken": "واشكروا لي ولا تكفرون",
+   "ref_second_line": true,
+   "start": 11.941,
+   "end": 14.352
+  },
+  {
+   "text": "أنت تذكره بلسانك الضعيف،\nفيذكرك هو، ربّ العالمين",
+   "highlight": [
+    "فيذكرك"
+   ],
+   "start": 14.392,
+   "end": 19.136
+  },
+  {
+   "text": "وفي الحديث القدسي،\nقال النبي ﷺ:",
+   "highlight": [
+    "القدسي"
+   ],
+   "start": 19.176,
+   "end": 23.176
+  },
+  {
+   "text": "«يَقُولُ اللَّهُ تَعَالَى:\nأَنَا عِنْدَ ظَنِّ عَبْدِي بِي،",
+   "style": "hadith",
+   "highlight": [
+    "ظَنِّ"
+   ],
+   "start": 23.216,
+   "end": 26.98
+  },
+  {
+   "text": "وَأَنَا مَعَهُ إِذَا ذَكَرَنِي،",
+   "style": "hadith",
+   "highlight": [
+    "مَعَهُ"
+   ],
+   "start": 27.02,
+   "end": 29.097
+  },
+  {
+   "text": "فَإِنْ ذَكَرَنِي فِي نَفْسِهِ\nذَكَرْتُهُ فِي نَفْسِي،",
+   "style": "hadith",
+   "start": 29.137,
+   "end": 32.431
+  },
+  {
+   "text": "وَإِنْ ذَكَرَنِي فِي مَلأٍ\nذَكَرْتُهُ فِي مَلأٍ خَيْرٍ مِنْهُمْ»",
+   "style": "hadith",
+   "spoken": "وان ذكرني في ملإن ذكرته في ملإن خيرن منهم",
+   "start": 32.471,
+   "end": 37.489
+  },
+  {
+   "text": "متفقٌ عليه\nالبخاري (7405) ومسلم (2675)",
+   "spoken": "رواه البخاري ومسلم",
+   "ref_second_line": true,
+   "start": 37.529,
+   "end": 39.764
+  },
+  {
+   "text": "فإن ذكرته وحدك في خلوتك،\nذكرك في نفسه",
+   "highlight": [
+    "خلوتك"
+   ],
+   "start": 39.804,
+   "end": 44.156
+  },
+  {
+   "text": "وإن ذكرته بين الناس،\nذكرك في جمعٍ خيرٍ منهم",
+   "highlight": [
+    "خيرٍ"
+   ],
+   "spoken": "وان ذكرته بين الناس ذكرك في جمعن خيرن منهم",
+   "start": 44.196,
+   "end": 49.019
+  },
+  {
+   "text": "وهو معك ما دمت تذكره،\nبعونه وتوفيقه وهدايته",
+   "highlight": [
+    "معك"
+   ],
+   "start": 49.059,
+   "end": 54.627
+  },
+  {
+   "text": "وهو عند ظنك به، فأحسن الظن بربك،\nمع العمل الصالح",
+   "highlight": [
+    "فأحسن"
+   ],
+   "start": 54.667,
+   "end": 59.765
+  },
+  {
+   "text": "فلا تستصغر ذكرك أبداً،\nولو كان كلمةً في الطريق",
+   "highlight": [
+    "تستصغر"
+   ],
+   "spoken": "فلا تستصغر ذكرك ابدا ولو كان كلمتن في الطريق",
+   "start": 59.805,
+   "end": 64.079
+  },
+  {
+   "text": "فمن ذكر الله ذكره الله",
+   "highlight": [
+    "ذكره"
+   ],
+   "start": 64.119,
+   "end": 67.02
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 67.06,
+   "end": 71.843
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 71.883,
+   "end": 78.289
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "مسجد عند الغسق",
+   "query": "mosque silhouette dusk blue",
+   "alt_queries": [
+    "minaret twilight",
+    "mosque evening lights"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 2
+   },
+   "desc": "ماء هادئ تحت سماء الساعة الزرقاء",
+   "query": "lake dusk reflection calm",
+   "alt_queries": [
+    "twilight lake mountains",
+    "calm water evening"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 2,
+    "offset": 2.8
+   },
+   "desc": "غيوم تتحرك فوق جبال",
+   "query": "clouds over mountains timelapse dusk",
+   "alt_queries": [
+    "mountain clouds twilight",
+    "mountain peaks clouds"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 3
+   },
+   "desc": "مئذنة تحت النجوم",
+   "query": "minaret night stars",
+   "alt_queries": [
+    "mosque dome night",
+    "mosque minaret night"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 4
+   },
+   "desc": "نجوم فوق جبل",
+   "query": "stars night sky timelapse",
+   "alt_queries": [
+    "milky way night",
+    "starry sky mountain"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 5
+   },
+   "desc": "قمر بين الغيوم",
+   "query": "full moon clouds night",
+   "alt_queries": [
+    "moon night sky",
+    "moonlight clouds"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 6
+   },
+   "desc": "رجل يمشي وحيداً من الخلف في الصحراء",
+   "query": "man walking desert back view",
+   "alt_queries": [
+    "man silhouette walking dunes",
+    "lone man walking sunset"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 6,
+    "offset": 2.6
+   },
+   "desc": "كثبان من الجو",
+   "query": "desert dunes aerial cinematic",
+   "alt_queries": [
+    "sand dunes aerial",
+    "desert dunes wind"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 7
+   },
+   "desc": "قباب مسجد ليلاً",
+   "query": "mosque interior lamps",
+   "alt_queries": [
+    "mosque interior night",
+    "islamic architecture lamps"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 8
+   },
+   "desc": "سماء ليلية ونجوم",
+   "query": "milky way timelapse",
+   "alt_queries": [
+    "starry night sky timelapse mountains",
+    "night sky stars rotating"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 9
+   },
+   "desc": "ضوء فجر يبزغ خلف الأفق",
+   "query": "dawn horizon first light",
+   "alt_queries": [
+    "sunrise horizon calm",
+    "early morning sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 10
+   },
+   "desc": "بحر هادئ عند الفجر",
+   "query": "calm sea dawn",
+   "alt_queries": [
+    "ocean dawn calm",
+    "sea sunrise slow"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 11
+   },
+   "desc": "ضباب فوق وادٍ مع شروق",
+   "query": "mosque dome night lights",
+   "alt_queries": [
+    "mosque illuminated night",
+    "minaret night"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 13
+   },
+   "desc": "نافذة وضوء صباحي هادئ",
+   "query": "morning light window curtain",
+   "alt_queries": [
+    "sunlight through window",
+    "sun rays window room"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 14
+   },
+   "desc": "مسجد واسع من الجو",
+   "query": "mosque courtyard sunset",
+   "alt_queries": [
+    "minaret golden hour",
+    "mosque sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 15
+   },
+   "desc": "جدول في غابة مع أشعة الشمس",
+   "query": "forest stream golden hour",
+   "alt_queries": [
+    "river stream forest",
+    "creek sunlight"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 16
+   },
+   "desc": "أشعة شمس بين الأشجار",
+   "query": "sun rays through trees forest",
+   "alt_queries": [
+    "sunbeams forest",
+    "sunlight trees morning"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 17
+   },
+   "desc": "يدان مرفوعتان بالدعاء",
+   "query": "muslim prayer hands",
+   "alt_queries": [
+    "dua hands",
+    "hands raised prayer sky"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 17,
+    "offset": 2.8
+   },
+   "desc": "درب في الطبيعة عند الغروب",
+   "query": "path field golden hour",
+   "alt_queries": [
+    "walking path sunset",
+    "country road golden hour"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 18
+   },
+   "desc": "شمس تغرب خلف جبل",
+   "query": "sunrise clouds golden",
+   "alt_queries": [
+    "sun rays clouds golden hour",
+    "golden sky clouds"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 19
+   },
+   "desc": "مسجد عند الغروب",
+   "query": "mosque silhouette sunset",
+   "alt_queries": [
+    "minaret sunset",
+    "mosque golden hour"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 20
+   },
+   "desc": "غروب فوق البحر",
+   "query": "calm sea sunset",
+   "alt_queries": [
+    "ocean sunset calm",
+    "sea golden hour"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  }
+ ]
+}
