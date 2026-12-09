@@ -1,0 +1,626 @@
+{
+ "slug": "ep16_dua_almatar",
+ "title": "إذا رأيت المطر… فقل ما كان النبي ﷺ يقوله",
+ "duration": 79.3,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "MI88rOZjXbH22N8KHXUo",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Ali – Calm & Deep Arabic Narrator)",
+  "script": "دُعَاءْ قَصِيرْ، كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُهُ إِذَا رَأَى الْمَطَرْ.\nلَحْظَةُ نُزُولِ الْمَطَرِ لَحْظَةُ رَحْمَةْ، فَلَا تَمُرَّ بِهَا غَافِلَا.\nقَالَ اللَّهُ تَعَالَى:\nوَهُوَ الَّذِي يُنَزِّلُ الْغَيْثَ مِنْ بَعْدِ مَا قَنَطُوا\nوَيَنْشُرُ رَحْمَتَهْ،\nوَهُوَ الْوَلِيُّ الْحَمِيدْ.\nفَالْغَيْثُ يَأْتِي بَعْدَ الْيَأْسْ، فِي وَقْتِ الْحَاجَةِ إِلَيْهْ، وَمَعَهُ رَحْمَةُ اللَّهْ.\nوَعَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا:\nأَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ إِذَا رَأَى الْمَطَرَ قَالْ:\nصَيِّبَنْ نَافِعَا.\nرَوَاهُ الْبُخَارِيّْ.\nوَالصَّيِّبُ هُوَ الْمَطَرُ الْمُنْهَمِرْ، تَسْأَلُ اللَّهَ أَنْ يَجْعَلَهُ نَافِعَا لَا ضَرَرَ فِيهْ.\nفَإِذَا سَمِعْتَ الْمَطَرَ عَلَى نَافِذَتِكْ، فَقُلْهَا.\nوَتَذَكَّرْ أَنَّ رَحْمَةَ اللَّهِ تَنْزِلُ مَعَهْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "إذا رأيت\nالمطر فقل",
+  "end": 3.0,
+  "highlight": [
+   "المطر"
+  ]
+ },
+ "badges": [
+  {
+   "text": "سورة الشورى: 28",
+   "cues": [
+    4,
+    6
+   ]
+  },
+  {
+   "text": "رواه البخاري",
+   "cues": [
+    8,
+    11
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912,
+  283431,
+  220161,
+  131292,
+  372041,
+  153874,
+  26771,
+  134296,
+  191441,
+  220356,
+  212404,
+  232419,
+  276646,
+  206272,
+  186405,
+  112429,
+  18390,
+  216058,
+  126924,
+  266428,
+  11721,
+  110714,
+  19627,
+  9825,
+  134913,
+  172759,
+  217605,
+  22555,
+  158229,
+  45550,
+  149927,
+  22070,
+  225756,
+  145320,
+  168572,
+  10885,
+  10767,
+  151629,
+  113004
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "دعاءٌ قصير، كان النبي ﷺ\nيقوله إذا رأى المطر",
+   "highlight": [
+    "المطر"
+   ],
+   "start": 0.0,
+   "end": 8.156
+  },
+  {
+   "text": "لحظة نزول المطر لحظة رحمة،\nفلا تمرّ بها غافلاً",
+   "highlight": [
+    "رحمة،"
+   ],
+   "start": 8.196,
+   "end": 14.235
+  },
+  {
+   "text": "قال الله تعالى:",
+   "highlight": [],
+   "start": 14.275,
+   "end": 16.627
+  },
+  {
+   "text": "﴿وَهُوَ ٱلَّذِى يُنَزِّلُ ٱلْغَيْثَ\nمِنۢ بَعْدِ مَا قَنَطُوا۟",
+   "highlight": [
+    "ٱلْغَيْثَ"
+   ],
+   "style": "quran",
+   "spoken": "وهو الذي ينزل الغيث من بعد ما قنطوا",
+   "start": 16.667,
+   "end": 21.411
+  },
+  {
+   "text": "وَيَنشُرُ رَحْمَتَهُۥ ۚ",
+   "highlight": [
+    "رَحْمَتَهُۥ"
+   ],
+   "style": "quran",
+   "spoken": "وينشر رحمته",
+   "start": 21.451,
+   "end": 24.078
+  },
+  {
+   "text": "وَهُوَ ٱلْوَلِىُّ ٱلْحَمِيدُ﴾\n[الشورى: 28]",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "وهو الولي الحميد",
+   "ref_second_line": true,
+   "start": 24.118,
+   "end": 26.627
+  },
+  {
+   "text": "فالغيث يأتي بعد اليأس،\nفي وقت الحاجة إليه، ومعه رحمة الله",
+   "highlight": [
+    "رحمة"
+   ],
+   "start": 26.667,
+   "end": 34.078
+  },
+  {
+   "text": "وعن عائشة رضي الله عنها:",
+   "highlight": [],
+   "start": 34.118,
+   "end": 37.11
+  },
+  {
+   "text": "أَنَّ رَسُولَ اللَّهِ ﷺ\nكَانَ إِذَا رَأَى الْمَطَرَ قَالَ:",
+   "highlight": [
+    "الْمَطَرَ"
+   ],
+   "style": "hadith",
+   "spoken": "ان رسول الله صلى الله عليه وسلم كان اذا راى المطر قال",
+   "start": 37.15,
+   "end": 43.117
+  },
+  {
+   "text": "«صَيِّبًا نَافِعًا»",
+   "highlight": [
+    "«صَيِّبًا",
+    "نَافِعًا»"
+   ],
+   "style": "hadith",
+   "spoken": "صيبن نافعا",
+   "start": 43.157,
+   "end": 45.215
+  },
+  {
+   "text": "رواه البخاري\nصحيح البخاري (1032)",
+   "highlight": [],
+   "spoken": "رواه البخاري",
+   "ref_second_line": true,
+   "start": 45.255,
+   "end": 47.666
+  },
+  {
+   "text": "والصيّب هو المطر المنهمر،\nتسأل الله أن يجعله نافعاً لا ضرر فيه",
+   "highlight": [
+    "نافعاً"
+   ],
+   "start": 47.706,
+   "end": 55.842
+  },
+  {
+   "text": "فإذا سمعت المطر على نافذتك،\nفقلها",
+   "highlight": [
+    "فقلها"
+   ],
+   "start": 55.882,
+   "end": 59.803
+  },
+  {
+   "text": "وتذكّر أن رحمة الله\nتنزل معه",
+   "highlight": [
+    "رحمة"
+   ],
+   "start": 59.843,
+   "end": 63.999
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 64.039,
+   "end": 71.136
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 71.176,
+   "end": 78.891
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "قطرات المطر على زجاج النافذة",
+   "query": "rain drops window glass cinematic",
+   "alt_queries": [
+    "rain on window close up",
+    "raindrops glass dark"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 3.4
+   },
+   "desc": "مسجد تحت سماء غائمة",
+   "query": "mosque cloudy sky",
+   "alt_queries": [
+    "mosque dome clouds",
+    "minaret clouds timelapse",
+    "mosque evening"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 2
+   },
+   "desc": "مطر يتساقط على أوراق خضراء",
+   "query": "rain drops leaves slow motion",
+   "alt_queries": [
+    "rain falling green leaves",
+    "raindrops leaf close up"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 2,
+    "offset": 3.0
+   },
+   "desc": "تموجات المطر على الماء",
+   "query": "rain ripples water surface",
+   "alt_queries": [
+    "raindrops water slow motion",
+    "rain falling pond"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 3
+   },
+   "desc": "سماء غائمة هادئة قبل المطر",
+   "query": "overcast sky clouds moving",
+   "alt_queries": [
+    "gray clouds timelapse calm",
+    "cloudy sky timelapse"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 4
+   },
+   "desc": "أرض جافة متشققة",
+   "query": "cracked soil drought",
+   "alt_queries": [
+    "dry cracked ground",
+    "drought dry land"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 4,
+    "offset": 2.6
+   },
+   "desc": "مطر يهطل على الحقول",
+   "query": "rain falling field landscape",
+   "alt_queries": [
+    "rain over meadow",
+    "rain countryside"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 5
+   },
+   "desc": "وادٍ أخضر بعد المطر",
+   "query": "green valley mist aerial",
+   "alt_queries": [
+    "green hills fog aerial",
+    "lush valley clouds"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 6
+   },
+   "desc": "ضباب فوق غابة بعد المطر",
+   "query": "forest mist after rain",
+   "alt_queries": [
+    "misty forest aerial",
+    "fog over trees"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 7
+   },
+   "desc": "قطرات المطر على ورقة خضراء داكنة",
+   "query": "rain leaf dark",
+   "alt_queries": [],
+   "look": "twilight",
+   "transition": "cut",
+   "in": 0.5
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 7,
+    "offset": 3.4
+   },
+   "desc": "نبتة خضراء تحت المطر",
+   "query": "plant sprout rain",
+   "alt_queries": [
+    "seedling rain drops",
+    "young plant water drops"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 8
+   },
+   "desc": "مطر على سطح بحيرة",
+   "query": "rain lake surface",
+   "alt_queries": [
+    "rain falling on water",
+    "rain river surface"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 9
+   },
+   "desc": "قطرات المطر على سطح الماء",
+   "query": "raindrops puddle slow motion",
+   "alt_queries": [
+    "rain falling water dark",
+    "rain ripples pond"
+   ],
+   "look": "twilight",
+   "transition": "cut",
+   "in": 25.0
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 10
+   },
+   "desc": "مطر غزير في غابة",
+   "query": "rain forest heavy",
+   "alt_queries": [
+    "rain in forest",
+    "tropical rain trees"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 11
+   },
+   "desc": "مطر على أغصان داكنة",
+   "query": "rain tree branches dark moody",
+   "alt_queries": [
+    "rain leaves dark green",
+    "rain forest moody"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 12
+   },
+   "desc": "مطر منهمر",
+   "query": "heavy rain downpour",
+   "alt_queries": [
+    "heavy rain falling",
+    "rainstorm street"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 12,
+    "offset": 3.4
+   },
+   "desc": "مطر على سنابل/زرع",
+   "query": "rain wheat field",
+   "alt_queries": [
+    "rain crops field",
+    "rain green field"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 13
+   },
+   "desc": "مطر على زجاج نافذة",
+   "query": "rain window glass drops",
+   "alt_queries": [
+    "raindrops window evening",
+    "rain glass bokeh"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 14
+   },
+   "desc": "شمس تخترق الغيوم بعد المطر",
+   "query": "sun rays through clouds after rain",
+   "alt_queries": [
+    "sunbeams clouds",
+    "sun breaking clouds"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 15
+   },
+   "desc": "تلال خضراء مشمسة من الجو",
+   "query": "green hills sunlight aerial",
+   "alt_queries": [
+    "green landscape golden hour aerial",
+    "meadow sunrise aerial"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 16
+   },
+   "desc": "قطرات ماء على ورقة في ضوء الشمس",
+   "query": "water drops leaf sunlight",
+   "alt_queries": [
+    "dew drops leaf sunrise",
+    "raindrops leaf golden light"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 16,
+    "offset": 3.4
+   },
+   "desc": "غروب ذهبي فوق البحر",
+   "query": "calm sea sunset",
+   "alt_queries": [
+    "ocean sunset calm",
+    "sea golden hour"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  }
+ ]
+}
