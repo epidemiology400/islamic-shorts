@@ -6,3 +6,5 @@ episodes/*/out/
 secrets*
 __pycache__/
 .keys/
+# مقاطع Pixabay أُعيد استعمالها محلياً في الحلقة 16 (مصدرها ورابطها في licenses.csv، وتُجلب من جديد عند الحاجة)
+episodes/ep16/clips/
