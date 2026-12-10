@@ -1,0 +1,617 @@
+{
+ "slug": "ep17_dhikr_wudu",
+ "title": "بعد الوضوء… كلمات تُفتح لك بها أبواب الجنة الثمانية",
+ "duration": 78.8,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "MI88rOZjXbH22N8KHXUo",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Ali – Calm & Deep Arabic Narrator)",
+  "script": "كَلِمَاتْ تَقُولُهَا بَعْدَ الْوُضُوءْ، تُفْتَحُ لَكَ بِهَا أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةْ.\nتَتَوَضَّأُ كُلَّ يَوْمْ، فَلَا يَفُتْكَ هَذَا الْأَجْرْ.\nقَالَ اللَّهُ تَعَالَى:\nإِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ\nوَيُحِبُّ الْمُتَطَهِّرِينْ.\nفَالْوُضُوءُ يُطَهِّرُ الْبَدَنْ، وَالشَّهَادَةُ بَعْدَهُ تُطَهِّرُ الْقَلْبْ.\nقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ:\nمَا مِنْكُمْ مِنْ أَحَدِنْ يَتَوَضَّأُ، فَيُبْلِغُ أَوْ فَيُسْبِغُ الْوُضُوءَ،\nثُمَّ يَقُولُ: أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنَّ مُحَمَّدَنْ عَبْدُ اللَّهِ وَرَسُولُهُ،\nإِلَّا فُتِحَتْ لَهُ أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةُ، يَدْخُلُ مِنْ أَيِّهَا شَاءْ.\nرَوَاهُ مُسْلِمْ.\nوَإِسْبَاغُ الْوُضُوءِ: إِتْمَامُهُ وَإِحْسَانُهْ.\nفَاجْعَلْهَا عَادَتَكَ بَعْدَ كُلِّ وُضُوءْ، فَالْعَمَلُ يَسِيرْ، وَالْأَجْرُ عَظِيمْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "قلها بعد\nالوضوء",
+  "end": 3.0,
+  "highlight": [
+   "الوضوء"
+  ]
+ },
+ "badges": [
+  {
+   "text": "سورة البقرة: 222",
+   "cues": [
+    4,
+    5
+   ]
+  },
+  {
+   "text": "رواه مسلم",
+   "cues": [
+    8,
+    11
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912,
+  283431,
+  220161,
+  131292,
+  372041,
+  153874,
+  26771,
+  134296,
+  191441,
+  220356,
+  212404,
+  232419,
+  276646,
+  206272,
+  186405,
+  112429,
+  18390,
+  216058,
+  126924,
+  266428,
+  11721,
+  110714,
+  19627,
+  9825,
+  134913,
+  172759,
+  217605,
+  22555,
+  158229,
+  45550,
+  149927,
+  22070,
+  225756,
+  145320,
+  168572,
+  10885,
+  10767,
+  151629,
+  113004,
+  181916,
+  227567,
+  220160,
+  214669,
+  21472,
+  7924,
+  328049,
+  36510,
+  16453,
+  91069,
+  40704,
+  98064,
+  90877,
+  34091,
+  258799,
+  367164,
+  165065,
+  45358
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "كلماتٌ تقولها بعد الوضوء،\nتُفتح لك بها أبواب الجنة الثمانية",
+   "highlight": [
+    "الجنة"
+   ],
+   "start": 0.0,
+   "end": 6.2
+  },
+  {
+   "text": "تتوضأ كل يوم،\nفلا يفُتْك هذا الأجر",
+   "highlight": [
+    "الأجر"
+   ],
+   "start": 6.24,
+   "end": 11.28
+  },
+  {
+   "text": "قال الله تعالى:",
+   "highlight": [],
+   "start": 11.32,
+   "end": 13.16
+  },
+  {
+   "text": "﴿إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "ان الله يحب التوابين",
+   "start": 13.2,
+   "end": 15.92
+  },
+  {
+   "text": "وَيُحِبُّ ٱلْمُتَطَهِّرِينَ﴾\n[البقرة: 222]",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "ويحب المتطهرين",
+   "ref_second_line": true,
+   "start": 15.96,
+   "end": 18.56
+  },
+  {
+   "text": "فالوضوء يطهّر البدن،\nوالشهادة بعده تطهّر القلب",
+   "highlight": [
+    "القلب"
+   ],
+   "start": 18.6,
+   "end": 24.4
+  },
+  {
+   "text": "قال رسول الله ﷺ:",
+   "highlight": [],
+   "start": 24.44,
+   "end": 27.84
+  },
+  {
+   "text": "«مَا مِنْكُمْ مِنْ أَحَدٍ يَتَوَضَّأُ\nفَيُبْلِغُ - أَوْ فَيُسْبِغُ - الْوُضُوءَ",
+   "highlight": [],
+   "style": "hadith",
+   "spoken": "ما منكم من احدن يتوضا فيبلغ او فيسبغ الوضوء",
+   "start": 27.88,
+   "end": 33.92
+  },
+  {
+   "text": "ثُمَّ يَقُولُ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ\nوَأَنَّ مُحَمَّدًا عَبْدُ اللَّهِ وَرَسُولُهُ",
+   "highlight": [
+    "أَشْهَدُ"
+   ],
+   "style": "hadith",
+   "spoken": "ثم يقول اشهد ان لا اله الا الله وان محمدن عبد الله ورسوله",
+   "start": 33.96,
+   "end": 42.6
+  },
+  {
+   "text": "إِلاَّ فُتِحَتْ لَهُ أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةُ\nيَدْخُلُ مِنْ أَيِّهَا شَاءَ»",
+   "highlight": [
+    "أَبْوَابُ"
+   ],
+   "style": "hadith",
+   "spoken": "الا فتحت له ابواب الجنة الثمانية يدخل من ايها شاء",
+   "start": 42.64,
+   "end": 50.16
+  },
+  {
+   "text": "رواه مسلم\nصحيح مسلم (234)",
+   "highlight": [],
+   "spoken": "رواه مسلم",
+   "ref_second_line": true,
+   "start": 50.2,
+   "end": 51.76
+  },
+  {
+   "text": "وإسباغ الوضوء:\nإتمامه وإحسانه",
+   "highlight": [
+    "إتمامه"
+   ],
+   "start": 51.8,
+   "end": 56.86
+  },
+  {
+   "text": "فاجعلها عادتك بعد كل وضوء،\nفالعمل يسير، والأجر عظيم",
+   "highlight": [
+    "عظيم"
+   ],
+   "start": 56.9,
+   "end": 63.4
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 63.44,
+   "end": 70.48
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 70.52,
+   "end": 78.365
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "جدول ماء بين الصخور والصنوبر",
+   "query": "river water flowing slow motion",
+   "alt_queries": [
+    "stream flowing forest",
+    "water stream rocks"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 3.6
+   },
+   "desc": "مئذنتا مسجد قول شريف تحت سماء الفجر",
+   "query": "mosque sunrise",
+   "alt_queries": [
+    "mosque minaret sky",
+    "mosque silhouette dawn"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 2
+   },
+   "desc": "ماء يتدفق على الحجر",
+   "query": "water drops stone slow motion",
+   "alt_queries": [
+    "water droplets splash slow motion",
+    "water drop close up"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 3
+   },
+   "desc": "شروق فوق بحر الغيوم",
+   "query": "sunrise clouds golden hour",
+   "alt_queries": [
+    "sun rays clouds",
+    "sunrise sky timelapse"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 4
+   },
+   "desc": "شلال وواد أخضر من الأعلى",
+   "query": "forest river dusk",
+   "alt_queries": [
+    "dark forest stream",
+    "calm river evening"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 5
+   },
+   "desc": "عشب ندي في ضوء الصباح",
+   "query": "river rocks morning light",
+   "alt_queries": [
+    "calm stream forest",
+    "mountain river"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 6
+   },
+   "desc": "ماء صافٍ بين الصخور",
+   "query": "clear stream rocks sunlight",
+   "alt_queries": [
+    "crystal clear water flowing",
+    "mountain stream clear water"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 6,
+    "offset": 3.5
+   },
+   "desc": "ضوء الشمس بين الأشجار",
+   "query": "sunlight forest morning rays",
+   "alt_queries": [
+    "sun rays trees",
+    "forest sunrise"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 7
+   },
+   "desc": "مسجد عند الغروب (ظلّ)",
+   "query": "mosque dome golden hour",
+   "alt_queries": [
+    "mosque dome sky",
+    "mosque architecture"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 8
+   },
+   "desc": "بحيرة هادئة عند الغروب",
+   "query": "calm lake dusk",
+   "alt_queries": [
+    "lake evening calm water",
+    "still water twilight"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 8,
+    "offset": 3.5
+   },
+   "desc": "بركة صغيرة بين الصخور",
+   "query": "water flowing channel",
+   "alt_queries": [
+    "water stream close up",
+    "flowing water sunlight"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 9
+   },
+   "desc": "شمس تغرب فوق البحر",
+   "query": "dawn horizon calm",
+   "alt_queries": [
+    "sunrise horizon sea",
+    "morning horizon clouds"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 9,
+    "offset": 3.5
+   },
+   "desc": "مئذنة مضاءة ليلاً",
+   "query": "minaret morning light",
+   "alt_queries": [
+    "minaret sky",
+    "mosque minaret sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 10
+   },
+   "desc": "قوس صخري فوق ماء صافٍ",
+   "query": "mosque arch door",
+   "alt_queries": [
+    "ornate wooden door",
+    "arched doorway light"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 10,
+    "offset": 3.5
+   },
+   "desc": "شلال في غابة خضراء",
+   "query": "green valley river aerial",
+   "alt_queries": [
+    "lush river landscape",
+    "river meadow"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 11
+   },
+   "desc": "شجرة ضخمة في غابة",
+   "query": "green trees sunlight",
+   "alt_queries": [
+    "green meadow trees",
+    "sunny forest"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 12
+   },
+   "desc": "جدول ماء في غابة",
+   "query": "water flowing over stones",
+   "alt_queries": [
+    "stream water stones close up",
+    "river rocks water"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 13
+   },
+   "desc": "فانوس بضوء دافئ",
+   "query": "mosque interior lamps",
+   "alt_queries": [
+    "mosque chandelier",
+    "mosque interior arches"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 13,
+    "offset": 3.8
+   },
+   "desc": "سنابل في ضوء الغروب",
+   "query": "golden wheat field sunset",
+   "alt_queries": [
+    "green hills sunrise",
+    "meadow golden hour"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 14
+   },
+   "desc": "مسجد السلطان أحمد تحت سماء غائمة",
+   "query": "mosque blue sky",
+   "alt_queries": [
+    "mosque aerial",
+    "mosque landscape"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 15
+   },
+   "desc": "بحيرة وأشجار عند الغروب",
+   "query": "calm lake sunset",
+   "alt_queries": [
+    "lake reflection sunset",
+    "sea sunset calm"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  }
+ ]
+}
