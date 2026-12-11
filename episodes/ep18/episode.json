@@ -1,0 +1,656 @@
+{
+ "slug": "ep18_akhir_albaqarah",
+ "title": "آيتان قبل أن تنام… من قرأهما في ليلة كفتاه",
+ "duration": 74.94,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "MI88rOZjXbH22N8KHXUo",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Ali – Calm & Deep Arabic Narrator)",
+  "script": "آيَتَانِ إِذَا قَرَأْتَهُمَا فِي لَيْلَةْ، كَفَتَاكْ.\nهُمَا آخِرُ آيَتَيْنِ مِنْ سُورَةِ الْبَقَرَةْ.\nوَمِنْهُمَا قَوْلُ اللَّهِ تَعَالَى:\nلَا يُكَلِّفُ اللَّهُ نَفْسَنْ\nإِلَّا وُسْعَهَا.\nفَمَا كَلَّفَكَ اللَّهُ بِهِ، فَأَنْتَ تُطِيقُهْ.\nوَفِي صَحِيحِ مُسْلِمْ: أَنَّ اللَّهَ قَالَ، بَعْدَ دَعَوَاتِهَا: قَدْ فَعَلْتْ.\nقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ:\nمَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ،\nفِي لَيْلَتِنْ كَفَتَاهْ.\nرَوَاهُ الْبُخَارِيُّ وَمُسْلِمْ.\nقَالَ النَّوَوِيُّ: قِيلَ كَفَتَاهُ مِنَ الْآفَاتِ فِي لَيْلَتِهْ،\nوَقِيلَ: مِنْ قِيَامِ لَيْلَتِهْ، وَيَجُوزُ أَنْ يُرَادَ الْأَمْرَانْ.\nفَاجْعَلْهُمَا وِرْدَكَ كُلَّ لَيْلَةْ، وَنَمْ مُطْمَئِنَّ الْقَلْبْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "آيتان\nتكفيانك",
+  "end": 3.0,
+  "highlight": [
+   "تكفيانك"
+  ]
+ },
+ "badges": [
+  {
+   "text": "سورة البقرة: 286",
+   "cues": [
+    4,
+    5
+   ]
+  },
+  {
+   "text": "رواه مسلم",
+   "cues": [
+    7,
+    7
+   ]
+  },
+  {
+   "text": "رواه البخاري ومسلم",
+   "cues": [
+    9,
+    11
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912,
+  283431,
+  220161,
+  131292,
+  372041,
+  153874,
+  26771,
+  134296,
+  191441,
+  220356,
+  212404,
+  232419,
+  276646,
+  206272,
+  186405,
+  112429,
+  18390,
+  216058,
+  126924,
+  266428,
+  11721,
+  110714,
+  19627,
+  9825,
+  134913,
+  172759,
+  217605,
+  22555,
+  158229,
+  45550,
+  149927,
+  22070,
+  225756,
+  145320,
+  168572,
+  10885,
+  10767,
+  151629,
+  113004,
+  181916,
+  227567,
+  220160,
+  214669,
+  21472,
+  7924,
+  328049,
+  36510,
+  16453,
+  91069,
+  40704,
+  98064,
+  90877,
+  34091,
+  258799,
+  367164,
+  165065,
+  45358,
+  34260,
+  180386,
+  149011,
+  11186,
+  13777,
+  326081,
+  153555,
+  11414,
+  24746,
+  159382,
+  16160,
+  190776,
+  257593,
+  66823
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "آيتان إذا قرأتهما في ليلة،\nكفتاك",
+   "highlight": [
+    "كفتاك"
+   ],
+   "start": 0.0,
+   "end": 6.0
+  },
+  {
+   "text": "هما آخر آيتين\nمن سورة البقرة",
+   "highlight": [
+    "البقرة"
+   ],
+   "start": 6.04,
+   "end": 10.08
+  },
+  {
+   "text": "ومنهما قول الله تعالى:",
+   "highlight": [],
+   "start": 10.12,
+   "end": 12.6
+  },
+  {
+   "text": "﴿لَا يُكَلِّفُ ٱللَّهُ نَفْسًا",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "لا يكلف الله نفسن",
+   "start": 12.64,
+   "end": 14.88
+  },
+  {
+   "text": "إِلَّا وُسْعَهَا﴾\n[البقرة: 286]",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "الا وسعها",
+   "ref_second_line": true,
+   "start": 14.92,
+   "end": 16.36
+  },
+  {
+   "text": "فما كلّفك الله به،\nفأنت تطيقه",
+   "highlight": [
+    "تطيقه"
+   ],
+   "start": 16.4,
+   "end": 21.04
+  },
+  {
+   "text": "وفي صحيح مسلم: أن الله قال\nبعد دعواتها: قد فعلت",
+   "highlight": [
+    "فعلت"
+   ],
+   "start": 21.08,
+   "end": 28.12
+  },
+  {
+   "text": "قال رسول الله ﷺ:",
+   "highlight": [],
+   "start": 28.16,
+   "end": 31.453
+  },
+  {
+   "text": "«مَنْ قَرَأَ بِالآيَتَيْنِ\nمِنْ آخِرِ سُورَةِ الْبَقَرَةِ",
+   "highlight": [],
+   "style": "hadith",
+   "spoken": "من قرا بالايتين من اخر سورة البقرة",
+   "start": 31.493,
+   "end": 35.56
+  },
+  {
+   "text": "فِي لَيْلَةٍ كَفَتَاهُ»",
+   "highlight": [],
+   "style": "hadith",
+   "spoken": "في ليلتن كفتاه",
+   "start": 35.6,
+   "end": 38.333
+  },
+  {
+   "text": "متفقٌ عليه\nالبخاري (5009) ومسلم (807)",
+   "highlight": [],
+   "spoken": "رواه البخاري ومسلم",
+   "ref_second_line": true,
+   "start": 38.373,
+   "end": 40.84
+  },
+  {
+   "text": "قال النووي: قيل كفتاه\nمن الآفات في ليلته",
+   "highlight": [
+    "الآفات"
+   ],
+   "start": 40.88,
+   "end": 46.82
+  },
+  {
+   "text": "وقيل: من قيام ليلته،\nويجوز أن يُراد الأمران",
+   "highlight": [
+    "الأمران"
+   ],
+   "start": 46.86,
+   "end": 52.52
+  },
+  {
+   "text": "فاجعلهما وردك كل ليلة،\nونم مطمئن القلب",
+   "highlight": [
+    "مطمئن"
+   ],
+   "start": 52.56,
+   "end": 59.84
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 59.88,
+   "end": 66.24
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 66.28,
+   "end": 74.67
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "جبل مكلّل بالثلج تحت غيوم الليل",
+   "query": "night sky stars timelapse",
+   "alt_queries": [
+    "starry night sky",
+    "milky way night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 3.4
+   },
+   "desc": "هلال فوق مدينة ليلاً",
+   "query": "crescent moon night sky",
+   "alt_queries": [
+    "moon clouds night",
+    "full moon night"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 2
+   },
+   "desc": "مسجد مضاء وانعكاسه في الماء (الساعة الزرقاء)",
+   "query": "mosque night illuminated",
+   "alt_queries": [
+    "mosque lights evening",
+    "mosque dome illuminated"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 3
+   },
+   "desc": "أمواج بحر عند الغسق",
+   "query": "calm sea twilight",
+   "alt_queries": [
+    "ocean blue hour",
+    "sea dusk waves"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 4
+   },
+   "desc": "مدينة ليلاً من أعلى الجبل",
+   "query": "mountains dusk aerial",
+   "alt_queries": [
+    "mountain range twilight",
+    "mountains blue hour"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 5
+   },
+   "desc": "بحيرة تحت سماء الغسق والنجوم",
+   "query": "calm lake night reflection",
+   "alt_queries": [
+    "lake twilight",
+    "still water dusk"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 6
+   },
+   "desc": "شمس تغرب خلف الجبال فوق بحيرة",
+   "query": "mountain lake twilight",
+   "alt_queries": [
+    "lake mountains dusk",
+    "calm lake evening mountains"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 6,
+    "offset": 2.3
+   },
+   "desc": "قطرات مطر على نافذة ليلاً",
+   "query": "window night rain",
+   "alt_queries": [
+    "rain on window night",
+    "rain drops glass night"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 7
+   },
+   "desc": "قمر خلف الغيوم فوق حقل",
+   "query": "clouds moonlight",
+   "alt_queries": [
+    "night clouds moving",
+    "clouds moon timelapse"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 7,
+    "offset": 3.5
+   },
+   "desc": "سماء الغروب",
+   "query": "sunset clouds dusk",
+   "alt_queries": [
+    "dusk sky clouds",
+    "evening sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 8
+   },
+   "desc": "بحر تحت غيوم الغروب",
+   "query": "mosque minaret silhouette dusk",
+   "alt_queries": [
+    "minaret dusk sky",
+    "mosque blue hour"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 9
+   },
+   "desc": "سماء النجوم فوق التلال",
+   "query": "desert night stars",
+   "alt_queries": [
+    "desert dunes night",
+    "sand dunes dusk"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 10
+   },
+   "desc": "قمر يغرب فوق البحر",
+   "query": "sea moonlight night",
+   "alt_queries": [
+    "moon reflection sea",
+    "ocean night moon"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 11
+   },
+   "desc": "نهر في وادٍ مثلج",
+   "query": "forest dusk",
+   "alt_queries": [
+    "trees twilight",
+    "forest blue hour"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 12
+   },
+   "desc": "شروق فوق بحر وضباب",
+   "query": "misty forest night",
+   "alt_queries": [
+    "forest moonlight",
+    "foggy forest dusk"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 12,
+    "offset": 3.5
+   },
+   "desc": "نهر جارٍ بين الأشجار",
+   "query": "calm river twilight",
+   "alt_queries": [
+    "river evening reflection",
+    "river dusk"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 13
+   },
+   "desc": "درب التبانة فوق الجبال",
+   "query": "stars timelapse mountains",
+   "alt_queries": [
+    "night sky mountains",
+    "starry sky landscape"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 13,
+    "offset": 3.5
+   },
+   "desc": "البدر بين الغيوم",
+   "query": "night sky clouds moon",
+   "alt_queries": [
+    "moonlight clouds",
+    "moon night sky timelapse"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 14
+   },
+   "desc": "مدينة مضاءة ليلاً من الأعلى",
+   "query": "town lights at night aerial",
+   "alt_queries": [
+    "village night lights",
+    "houses lights evening"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 14,
+    "offset": 3.6
+   },
+   "desc": "شارع قرية ليلاً تحت القمر",
+   "query": "window light night",
+   "alt_queries": [
+    "night window warm light",
+    "warm lamp light window night"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 15
+   },
+   "desc": "مسجد بمآذن عند الغروب وانعكاسه",
+   "query": "mosque sunset silhouette",
+   "alt_queries": [
+    "mosque twilight",
+    "mosque evening sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s23",
+   "at": {
+    "cue": 16
+   },
+   "desc": "شروق فوق البحر",
+   "query": "sunrise horizon calm sea",
+   "alt_queries": [
+    "dawn sea",
+    "sunrise clouds"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  }
+ ]
+}
