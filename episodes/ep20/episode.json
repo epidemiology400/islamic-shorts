@@ -1,0 +1,645 @@
+{
+ "slug": "ep20_kalimat_alghadab",
+ "title": "إذا غضبت… قل هذه الكلمة",
+ "duration": 70.14,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "MI88rOZjXbH22N8KHXUo",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Ali – Calm & Deep Arabic Narrator)",
+  "script": "كَلِمَةْ لَوْ قُلْتَهَا وَأَنْتَ غَاضِبْ، لَذَهَبَ عَنْكَ مَا تَجِدْ.\nاسْتَبَّ رَجُلَانِ عِنْدَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ،\nوَقَدِ احْمَرَّ وَجْهُ أَحَدِهِمَا مِنَ الْغَضَبْ، فَقَالَ:\nإِنِّي لَأَعْلَمُ كَلِمَةَنْ لَوْ قَالَهَا، لَذَهَبَ عَنْهُ مَا يَجِدْ،\nلَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمْ.\nرَوَاهُ الْبُخَارِيُّ وَمُسْلِمْ.\nوَقَالَ اللَّهُ تَعَالَى:\nوَإِمَّا يَنْزَغَنَّكَ مِنَ الشَّيْطَانِ نَزْغُنْ فَاسْتَعِذْ بِاللَّهْ،\nإِنَّهُ سَمِيعُنْ عَلِيمْ.\nوَمِنْ نَزْغِ الشَّيْطَانِ الْغَضَبْ، كَمَا ذَكَرَ ابْنُ كَثِيرْ.\nفَقَبْلَ أَنْ تَرُدَّ بِكَلِمَةِنْ تَنْدَمُ عَلَيْهَا، قُلْ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمْ.\nفَاللَّهُ يَسْمَعُ اسْتِعَاذَتَكْ، وَيَعْلَمُ حَالَكْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "كلمة تُذهب\nغضبك",
+  "end": 3.0,
+  "highlight": [
+   "غضبك"
+  ]
+ },
+ "badges": [
+  {
+   "text": "رواه البخاري ومسلم",
+   "cues": [
+    4,
+    6
+   ]
+  },
+  {
+   "text": "سورة الأعراف: 200",
+   "cues": [
+    8,
+    9
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912,
+  283431,
+  220161,
+  131292,
+  372041,
+  153874,
+  26771,
+  134296,
+  191441,
+  220356,
+  212404,
+  232419,
+  276646,
+  206272,
+  186405,
+  112429,
+  18390,
+  216058,
+  126924,
+  266428,
+  11721,
+  110714,
+  19627,
+  9825,
+  134913,
+  172759,
+  217605,
+  22555,
+  158229,
+  45550,
+  149927,
+  22070,
+  225756,
+  145320,
+  168572,
+  10885,
+  10767,
+  151629,
+  113004,
+  181916,
+  227567,
+  220160,
+  214669,
+  21472,
+  7924,
+  328049,
+  36510,
+  16453,
+  91069,
+  40704,
+  98064,
+  90877,
+  34091,
+  258799,
+  367164,
+  165065,
+  45358,
+  34260,
+  180386,
+  149011,
+  11186,
+  13777,
+  326081,
+  153555,
+  11414,
+  24746,
+  159382,
+  16160,
+  190776,
+  257593,
+  66823,
+  18386,
+  254787,
+  367929,
+  366273,
+  262215,
+  215484,
+  138891,
+  223459,
+  189975,
+  146169,
+  204326,
+  164737,
+  371959,
+  215472,
+  245583,
+  264963,
+  201308,
+  263959,
+  15779,
+  9153,
+  389491,
+  275983
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "كلمة لو قلتها وأنت غاضب،\nلذهب عنك ما تجد",
+   "highlight": [
+    "غاضب"
+   ],
+   "start": 0.0,
+   "end": 5.133
+  },
+  {
+   "text": "استبّ رجلان عند النبي ﷺ",
+   "highlight": [
+    "استبّ"
+   ],
+   "start": 5.173,
+   "end": 9.86
+  },
+  {
+   "text": "وقد احمرّ وجه أحدهما من الغضب،\nفقال:",
+   "highlight": [
+    "الغضب"
+   ],
+   "start": 9.9,
+   "end": 13.92
+  },
+  {
+   "text": "«إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا\nلَذَهَبَ عَنْهُ مَا يَجِدُ،",
+   "highlight": [],
+   "style": "hadith",
+   "spoken": "إني لأعلم كلمةن لو قالها لذهب عنه ما يجد",
+   "start": 13.96,
+   "end": 19.24
+  },
+  {
+   "text": "لَوْ قَالَ: أَعُوذُ بِاللَّهِ\nمِنَ الشَّيْطَانِ الرَّجِيمِ»",
+   "highlight": [],
+   "style": "hadith",
+   "start": 19.28,
+   "end": 23.68
+  },
+  {
+   "text": "متفقٌ عليه\nالبخاري (6115) ومسلم (2610)",
+   "highlight": [],
+   "spoken": "رواه البخاري ومسلم",
+   "ref_second_line": true,
+   "start": 23.72,
+   "end": 26.6
+  },
+  {
+   "text": "وقال الله تعالى:",
+   "highlight": [],
+   "start": 26.64,
+   "end": 28.92
+  },
+  {
+   "text": "﴿وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيْطَـٰنِ نَزْغٌ\nفَٱسْتَعِذْ بِٱللَّهِ ۚ",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "وإما ينزغنك من الشيطان نزغن فاستعذ بالله",
+   "start": 28.96,
+   "end": 35.04
+  },
+  {
+   "text": "إِنَّهُۥ سَمِيعٌ عَلِيمٌ﴾\n[الأعراف: 200]",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "إنه سميعن عليم",
+   "ref_second_line": true,
+   "start": 35.08,
+   "end": 37.8
+  },
+  {
+   "text": "ومن نزغ الشيطان الغضب،\nكما ذكر ابن كثير",
+   "highlight": [
+    "الغضب"
+   ],
+   "start": 37.84,
+   "end": 42.54
+  },
+  {
+   "text": "فقبل أن تردّ بكلمةٍ تندم عليها،\nقل: أعوذ بالله من الشيطان الرجيم",
+   "highlight": [
+    "أعوذ"
+   ],
+   "spoken": "فقبل أن ترد بكلمةن تندم عليها قل أعوذ بالله من الشيطان الرجيم",
+   "start": 42.58,
+   "end": 50.8
+  },
+  {
+   "text": "فالله يسمع استعاذتك،\nويعلم حالك",
+   "highlight": [
+    "يسمع"
+   ],
+   "start": 50.84,
+   "end": 55.84
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 55.88,
+   "end": 62.08
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 62.12,
+   "end": 69.745
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "أمواج هائجة تحت سماء غائمة",
+   "query": "stormy sea waves slow motion",
+   "alt_queries": [
+    "rough ocean waves dark clouds",
+    "waves crashing rocks"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 3.0
+   },
+   "desc": "موج يرتطم بالصخور",
+   "query": "waves crashing rocks cinematic",
+   "alt_queries": [
+    "sea storm waves",
+    "ocean waves rocks"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 2
+   },
+   "desc": "غيوم داكنة تتحرك",
+   "query": "dark storm clouds timelapse",
+   "alt_queries": [
+    "storm clouds moving",
+    "thunderstorm clouds sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 3
+   },
+   "desc": "سماء عاصفة وبرق بعيد",
+   "query": "lightning clouds night",
+   "alt_queries": [
+    "thunderstorm lightning sky",
+    "storm lightning"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 3,
+    "offset": 3.0
+   },
+   "desc": "ساحل صخري ضبابي تضربه الأمواج",
+   "query": "strong wind trees storm",
+   "alt_queries": [
+    "trees wind storm",
+    "wind blowing grass storm"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 4
+   },
+   "desc": "بحيرة هادئة في الضباب وقارب بعيد",
+   "query": "mist over lake morning calm",
+   "alt_queries": [
+    "fog lake calm",
+    "misty lake"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 4,
+    "offset": 3.5
+   },
+   "desc": "غسق برتقالي فوق بحيرة وأشجار",
+   "query": "calm lake reflection dusk",
+   "alt_queries": [
+    "still water reflection evening",
+    "calm lake blue hour"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 5
+   },
+   "desc": "سطح بحر هادئ",
+   "query": "mosque minaret blue hour",
+   "alt_queries": [
+    "mosque silhouette dusk",
+    "mosque night illuminated"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 5,
+    "offset": 2.2
+   },
+   "desc": "تموجات ماء ذهبية",
+   "query": "calm water surface evening",
+   "alt_queries": [
+    "calm sea surface",
+    "gentle ripples water"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 6
+   },
+   "desc": "مسجد عثماني من الأعلى",
+   "query": "mosque minaret city aerial",
+   "alt_queries": [
+    "mosque golden hour",
+    "mosque sunrise"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 7
+   },
+   "desc": "غروب وردي فوق بحيرة",
+   "query": "clouds sunset timelapse calm",
+   "alt_queries": [
+    "evening clouds slow",
+    "sky clouds dusk"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 8
+   },
+   "desc": "بحر هادئ عند الغروب",
+   "query": "calm sea sunset horizon",
+   "alt_queries": [
+    "ocean sunset calm",
+    "sea horizon dusk"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 8,
+    "offset": 3.5
+   },
+   "desc": "شاطئ صخري هادئ",
+   "query": "gentle waves beach dusk",
+   "alt_queries": [
+    "calm waves shore evening",
+    "small waves sand"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 9
+   },
+   "desc": "شمس تغرب على شاطئ رملي",
+   "query": "sea horizon blue hour",
+   "alt_queries": [
+    "ocean twilight",
+    "calm ocean evening"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 10
+   },
+   "desc": "عشب يتمايل في الريح عند الغروب",
+   "query": "grass wind sunset field",
+   "alt_queries": [
+    "meadow wind evening",
+    "wheat field wind sunset"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 11
+   },
+   "desc": "أمواج عند الغسق",
+   "query": "calm sea twilight slow",
+   "alt_queries": [
+    "ocean dusk calm",
+    "sea horizon evening"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 11,
+    "offset": 5.5
+   },
+   "desc": "موج قريب في ضوء الغروب",
+   "query": "rain drops water surface slow motion",
+   "alt_queries": [
+    "rain on lake",
+    "raindrops puddle"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 13
+   },
+   "desc": "بحر فيروزي هادئ",
+   "query": "aerial sea sunset calm",
+   "alt_queries": [
+    "drone ocean sunset",
+    "sunset sea aerial"
+   ],
+   "look": "twilight",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 13,
+    "offset": 3.5
+   },
+   "desc": "شجرة على تلة عند الغروب",
+   "query": "mosque silhouette sunset",
+   "alt_queries": [
+    "mosque dusk silhouette",
+    "mosque courtyard sunset"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s22",
+   "at": {
+    "cue": 14
+   },
+   "desc": "غروب وردي فوق بحيرة ونخيل",
+   "query": "sunset clouds orange calm",
+   "alt_queries": [
+    "sun setting horizon sea",
+    "golden sunset sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  },
+  {
+   "id": "s23",
+   "at": {
+    "cue": 14,
+    "offset": 4.0
+   },
+   "desc": "غروب بين الغيوم فوق البحر",
+   "query": "twilight sky calm",
+   "alt_queries": [
+    "dusk sky gradient",
+    "blue hour sky"
+   ],
+   "look": "twilight",
+   "transition": "cut"
+  }
+ ]
+}
