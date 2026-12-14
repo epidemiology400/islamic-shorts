@@ -186,6 +186,7 @@ LICENSES = {
     "mixkit": {"name": "Mixkit Video Free License", "attribution": "optional",
                "must_contain": "free"},          # Restricted License = استعمال شخصي فقط → مرفوض
     "coverr": {"name": "Coverr License", "attribution": "optional"},
+    "elevenlabs": {"name": "ElevenLabs Sound Effects (generated)", "attribution": "recommended"},  # مؤثرات بيئية مولّدة بحساب المستخدم
     "own": {"name": "تصوير/ملكية خاصة", "attribution": "none"},
     "test": {"name": "مقطع اختبار — لا يُنشر", "attribution": "none", "test_only": True},
 }
