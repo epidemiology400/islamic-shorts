@@ -1,0 +1,656 @@
+{
+ "slug": "ep21_almusiba",
+ "title": "إذا أصابتك مصيبة… فقل هذه الكلمات",
+ "duration": 75.58,
+ "audio": {
+  "from_tts": false,
+  "file": "vo_master.wav",
+  "voice_id": "MI88rOZjXbH22N8KHXUo",
+  "model_id": "eleven_v3",
+  "ambience": [],
+  "credit": "التعليق الصوتي: مولّد بـ ElevenLabs (صوت Ali – Calm & Deep Arabic Narrator)",
+  "script": "إِذَا أَصَابَتْكَ مُصِيبَةْ، فَاجْعَلْ أَوَّلَ مَا تَقُولُهُ هَذِهِ الْكَلِمَاتْ.\nقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ:\nمَا مِنْ مُسْلِمِنْ تُصِيبُهُ مُصِيبَةُنْ، فَيَقُولُ مَا أَمَرَهُ اللَّهْ:\nإِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونْ،\nاللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرَنْ مِنْهَا،\nإِلَّا أَخْلَفَ اللَّهُ لَهُ خَيْرَنْ مِنْهَا.\nرَوَاهُ مُسْلِمْ.\nوَمَا أَمَرَ اللَّهُ بِهِ، جَاءَ فِي قَوْلِهِ تَعَالَى:\nالَّذِينَ إِذَا أَصَابَتْهُمْ مُصِيبَةُنْ،\nقَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونْ.\nفَمَعْنَاهَا أَنَّنَا مِلْكُ اللَّهْ، وَإِلَيْهِ نَرْجِعْ.\nوَمَا أَخَذَهُ مِنْكَ، فَهُوَ لَهُ قَبْلَ أَنْ يَكُونَ لَكْ.\nفَقُلْهَا بِيَقِينْ، وَانْتَظِرْ مِنَ اللَّهِ الْعِوَضْ.\nيُشَرِّفُنَا انْضِمَامُكَ إِلَى قَنَاتِنَا، وَلَا تَبْخَلْ عَلَيْنَا بِإِعْجَابِكْ، فَبِتَفَاعُلِكُمْ يَنْتَشِرُ هَذَا الْخَيْرْ، وَلَنَا وَلَكُمُ الْأَجْرُ بِإِذْنِ اللَّهْ."
+ },
+ "fonts": {
+  "narration": [
+   "Tajawal",
+   "Cairo"
+  ],
+  "hadith": [
+   "Amiri"
+  ],
+  "quran": [
+   "Amiri Quran",
+   "Amiri"
+  ]
+ },
+ "style": {
+  "accent": "#D4A64A",
+  "margin_bottom": 560,
+  "karaoke": true,
+  "max_shot": 4.0
+ },
+ "fade_out": 1.0,
+ "hook": {
+  "text": "قلها عند\nالمصيبة",
+  "end": 3.0,
+  "highlight": [
+   "المصيبة"
+  ]
+ },
+ "badges": [
+  {
+   "text": "رواه مسلم",
+   "cues": [
+    3,
+    7
+   ]
+  },
+  {
+   "text": "سورة البقرة: 156",
+   "cues": [
+    9,
+    10
+   ]
+  }
+ ],
+ "reject_ids": [
+  212433,
+  236256,
+  264386,
+  135877,
+  140571,
+  18392,
+  122355,
+  73847,
+  204756,
+  250395,
+  132554,
+  360754,
+  224387,
+  181786,
+  285663,
+  21536,
+  223829,
+  201404,
+  273961,
+  30087,
+  382383,
+  1917,
+  283533,
+  307864,
+  382382,
+  12687,
+  266987,
+  4722,
+  164360,
+  158690,
+  273965,
+  213035,
+  28975,
+  310093,
+  846,
+  67358,
+  209140,
+  47052,
+  270940,
+  230248,
+  157352,
+  156373,
+  168811,
+  214766,
+  12866,
+  7093,
+  12127,
+  217105,
+  217850,
+  326739,
+  204006,
+  4753,
+  130073,
+  124062,
+  27111,
+  20837,
+  189271,
+  322969,
+  284568,
+  203449,
+  153821,
+  153559,
+  211067,
+  159306,
+  184067,
+  197531,
+  10822,
+  112957,
+  229128,
+  184734,
+  47905,
+  19600,
+  389889,
+  188912,
+  283431,
+  220161,
+  131292,
+  372041,
+  153874,
+  26771,
+  134296,
+  191441,
+  220356,
+  212404,
+  232419,
+  276646,
+  206272,
+  186405,
+  112429,
+  18390,
+  216058,
+  126924,
+  266428,
+  11721,
+  110714,
+  19627,
+  9825,
+  134913,
+  172759,
+  217605,
+  22555,
+  158229,
+  45550,
+  149927,
+  22070,
+  225756,
+  145320,
+  168572,
+  10885,
+  10767,
+  151629,
+  113004,
+  181916,
+  227567,
+  220160,
+  214669,
+  21472,
+  7924,
+  328049,
+  36510,
+  16453,
+  91069,
+  40704,
+  98064,
+  90877,
+  34091,
+  258799,
+  367164,
+  165065,
+  45358,
+  34260,
+  180386,
+  149011,
+  11186,
+  13777,
+  326081,
+  153555,
+  11414,
+  24746,
+  159382,
+  16160,
+  190776,
+  257593,
+  66823,
+  18386,
+  254787,
+  367929,
+  366273,
+  262215,
+  215484,
+  138891,
+  223459,
+  189975,
+  146169,
+  204326,
+  164737,
+  371959,
+  215472,
+  245583,
+  264963,
+  201308,
+  263959,
+  15779,
+  9153,
+  389491,
+  275983,
+  177097,
+  189575,
+  2337,
+  233867,
+  221180,
+  34826,
+  238032,
+  149453
+ ],
+ "signature": {
+  "text": "@f_s_400"
+ },
+ "cues": [
+  {
+   "text": "إذا أصابتك مصيبة،\nفاجعل أول ما تقوله هذه الكلمات",
+   "highlight": [
+    "الكلمات"
+   ],
+   "start": 0.0,
+   "end": 6.8
+  },
+  {
+   "text": "قال النبي ﷺ:",
+   "highlight": [],
+   "start": 6.84,
+   "end": 9.6
+  },
+  {
+   "text": "«مَا مِنْ مُسْلِمٍ تُصِيبُهُ مُصِيبَةٌ\nفَيَقُولُ مَا أَمَرَهُ اللَّهُ:",
+   "highlight": [],
+   "style": "hadith",
+   "spoken": "ما من مسلمن تصيبه مصيبةن فيقول ما أمره الله",
+   "start": 9.64,
+   "end": 15.2
+  },
+  {
+   "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ،",
+   "highlight": [],
+   "style": "hadith",
+   "start": 15.24,
+   "end": 19.78
+  },
+  {
+   "text": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي\nوَأَخْلِفْ لِي خَيْرًا مِنْهَا،",
+   "highlight": [],
+   "style": "hadith",
+   "spoken": "اللهم أجرني في مصيبتي وأخلف لي خيرن منها",
+   "start": 19.82,
+   "end": 25.94
+  },
+  {
+   "text": "إِلاَّ أَخْلَفَ اللَّهُ لَهُ\nخَيْرًا مِنْهَا»",
+   "highlight": [],
+   "style": "hadith",
+   "spoken": "إلا أخلف الله له خيرن منها",
+   "start": 25.98,
+   "end": 29.52
+  },
+  {
+   "text": "رواه مسلم\nصحيح مسلم (918)",
+   "highlight": [],
+   "spoken": "رواه مسلم",
+   "ref_second_line": true,
+   "start": 29.56,
+   "end": 31.6
+  },
+  {
+   "text": "وما أمر الله به،\nجاء في قوله تعالى:",
+   "highlight": [],
+   "start": 31.64,
+   "end": 36.04
+  },
+  {
+   "text": "﴿ٱلَّذِينَ إِذَآ أَصَـٰبَتْهُم مُّصِيبَةٌ",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "الذين إذا أصابتهم مصيبةن",
+   "start": 36.08,
+   "end": 40.02
+  },
+  {
+   "text": "قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ﴾\n[البقرة: 156]",
+   "highlight": [],
+   "style": "quran",
+   "spoken": "قالوا إنا لله وإنا إليه راجعون",
+   "ref_second_line": true,
+   "start": 40.06,
+   "end": 44.88
+  },
+  {
+   "text": "فمعناها أننا ملك الله،\nوإليه نرجع",
+   "highlight": [
+    "ملك"
+   ],
+   "start": 44.92,
+   "end": 50.96
+  },
+  {
+   "text": "وما أخذه منك،\nفهو له قبل أن يكون لك",
+   "highlight": [
+    "له"
+   ],
+   "start": 51.0,
+   "end": 56.0
+  },
+  {
+   "text": "فقلها بيقين،\nوانتظر من الله العوض",
+   "highlight": [
+    "العوض"
+   ],
+   "start": 56.04,
+   "end": 60.88
+  },
+  {
+   "text": "يشرّفنا انضمامك إلى قناتنا،\nولا تبخل علينا بإعجابك",
+   "highlight": [
+    "انضمامك"
+   ],
+   "start": 60.92,
+   "end": 67.2
+  },
+  {
+   "text": "فبتفاعلكم ينتشر هذا الخير،\nولنا ولكم الأجر بإذن الله",
+   "highlight": [
+    "الخير"
+   ],
+   "start": 67.24,
+   "end": 75.17
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "at": {
+    "cue": 1
+   },
+   "desc": "شجرة وحيدة في ضباب الفجر",
+   "query": "lonely tree fog dawn cinematic",
+   "alt_queries": [
+    "foggy field sunrise",
+    "misty morning tree"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 3.0
+   },
+   "desc": "قطرات مطر على زجاج النافذة",
+   "query": "rain drops window slow motion",
+   "alt_queries": [
+    "rain on glass",
+    "raindrops window"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s03",
+   "at": {
+    "cue": 2
+   },
+   "desc": "مئذنة مسجد عند الفجر",
+   "query": "mosque minaret sunrise",
+   "alt_queries": [
+    "mosque dawn",
+    "mosque silhouette sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s04",
+   "at": {
+    "cue": 3
+   },
+   "desc": "بحيرة هادئة يعلوها الضباب",
+   "query": "mist over water sunrise",
+   "alt_queries": [
+    "foggy lake dawn",
+    "morning fog river"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s05",
+   "at": {
+    "cue": 3,
+    "offset": 3.0
+   },
+   "desc": "جبال وغيوم عند الشروق",
+   "query": "mountains clouds sunrise aerial",
+   "alt_queries": [
+    "mountain sunrise fog",
+    "sunrise valley mist"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s06",
+   "at": {
+    "cue": 4
+   },
+   "desc": "موج هادئ في ضوء الشروق",
+   "query": "gentle waves sunrise slow motion",
+   "alt_queries": [
+    "sea sunrise calm",
+    "ocean waves morning"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s07",
+   "at": {
+    "cue": 5
+   },
+   "desc": "قبة مسجد في ضوء الصباح",
+   "query": "mosque dome morning light",
+   "alt_queries": [
+    "mosque golden hour",
+    "mosque sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s08",
+   "at": {
+    "cue": 5,
+    "offset": 3.0
+   },
+   "desc": "أشعة الشمس بين أشجار الغابة",
+   "query": "sunlight through trees morning",
+   "alt_queries": [
+    "sun rays trees",
+    "forest sunrise light"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s09",
+   "at": {
+    "cue": 6
+   },
+   "desc": "شمس تشرق فوق البحر",
+   "query": "sunrise over sea horizon",
+   "alt_queries": [
+    "sun rising ocean",
+    "sunrise horizon calm"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s10",
+   "at": {
+    "cue": 7
+   },
+   "desc": "قطرات ندى على العشب",
+   "query": "morning dew grass close up",
+   "alt_queries": [
+    "dew drops leaves",
+    "dew grass sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s11",
+   "at": {
+    "cue": 8
+   },
+   "desc": "صحن مسجد صباحاً",
+   "query": "mosque arches morning light",
+   "alt_queries": [
+    "mosque courtyard",
+    "mosque interior arches"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s12",
+   "at": {
+    "cue": 9
+   },
+   "desc": "سماء الفجر وغيوم تتحرك ببطء",
+   "query": "dawn sky clouds timelapse",
+   "alt_queries": [
+    "sunrise clouds slow",
+    "morning sky clouds"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s13",
+   "at": {
+    "cue": 10
+   },
+   "desc": "بحر هادئ من الأعلى عند الشروق",
+   "query": "aerial calm sea sunrise",
+   "alt_queries": [
+    "drone ocean sunrise",
+    "sea aerial morning"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s14",
+   "at": {
+    "cue": 11
+   },
+   "desc": "نهر يجري في الصباح",
+   "query": "river flowing morning sunlight",
+   "alt_queries": [
+    "stream water forest morning",
+    "river sunrise"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s15",
+   "at": {
+    "cue": 12
+   },
+   "desc": "أوراق الخريف تتساقط",
+   "query": "autumn forest falling leaves",
+   "alt_queries": [
+    "leaves falling forest",
+    "autumn leaves ground"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s16",
+   "at": {
+    "cue": 12,
+    "offset": 3.0
+   },
+   "desc": "رمل ينساب بين الأصابع",
+   "query": "sand slipping through fingers",
+   "alt_queries": [
+    "hand sand beach",
+    "sand flowing hand"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s17",
+   "at": {
+    "cue": 13
+   },
+   "desc": "ضوء الشمس يخترق الغيوم",
+   "query": "sun rays clouds sky sunrise",
+   "alt_queries": [
+    "sunbeams sky",
+    "god rays clouds"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s18",
+   "at": {
+    "cue": 13,
+    "offset": 3.0
+   },
+   "desc": "براعم أزهار تتفتح",
+   "query": "flower dew morning sunlight",
+   "alt_queries": [
+    "blooming flower sunlight",
+    "flower bud spring sun"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s19",
+   "at": {
+    "cue": 14
+   },
+   "desc": "مسجد ومئذنة عند الشروق",
+   "query": "mosque minaret silhouette sunrise",
+   "alt_queries": [
+    "mosque sunrise sky",
+    "mosque morning aerial"
+   ],
+   "look": "dawn",
+   "transition": "dissolve"
+  },
+  {
+   "id": "s20",
+   "at": {
+    "cue": 15
+   },
+   "desc": "شروق ذهبي فوق بحر هادئ",
+   "query": "golden sunrise calm sea",
+   "alt_queries": [
+    "sunrise ocean calm",
+    "sea sunrise golden"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  },
+  {
+   "id": "s21",
+   "at": {
+    "cue": 15,
+    "offset": 4.0
+   },
+   "desc": "سماء صباحية هادئة",
+   "query": "morning sky soft clouds",
+   "alt_queries": [
+    "sunrise sky calm",
+    "dawn sky"
+   ],
+   "look": "dawn",
+   "transition": "cut"
+  }
+ ]
+}
