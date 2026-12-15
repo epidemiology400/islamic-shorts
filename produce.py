@@ -892,8 +892,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             nxt = cues[ci + 1]["start"] if ci + 1 < len(cues) else c["end"] + 5
             kt = karaoke_text(c, words, nxt, gold)
             if kt:
+                fs = r"\fs%d" % c["size"] if c.get("size") else ""      # حجم خاص لجملة (مثل صفحة الختام الواحدة)
                 lines.append(f"Dialogue: 0,{tc(c['start'])},{tc(c['end'])},Narr,,0,0,0,,"
-                             + r"{\fad(120,200)\2c" + ass_color(st.get("karaoke_dim", "#9A9A9A")) + "}" + kt)
+                             + r"{\fad(120,200)" + fs + r"\2c" + ass_color(st.get("karaoke_dim", "#9A9A9A")) + "}" + kt)
                 continue
         parts = c["text"].split("\n")
         body = []
@@ -906,7 +907,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 if w in p:
                     p = p.replace(w, r"{\c" + gold + "}" + w + r"{\c}", 1) if style != "Quran" else p
             body.append(p)
-        txt = r"{\fad(160,200)}" + r"\N".join(body)
+        txt = r"{\fad(160,200)" + (r"\fs%d" % c["size"] if c.get("size") else "") + "}" + r"\N".join(body)
         lines.append(f"Dialogue: 0,{tc(c['start'])},{tc(c['end'])},{style},,0,0,0,,{txt}")
     out_path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8-sig")
 
