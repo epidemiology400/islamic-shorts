@@ -10,5 +10,3 @@ __pycache__/
 episodes/ep16/clips/
 # نسخ احتياطية محلية يصنعها أمر patch
 episodes/*/*.before_patch_*
-# مقطع السراج في الحلقة 26 مُعاد تأطيره من Pixabay #105828 (طريقة إعادة صنعه في PRODUCTION.md)
-episodes/ep26/clips/
