@@ -818,6 +818,57 @@ def karaoke_text(c, words, next_start, gold):
 
 DEFAULT_SIGNATURE = "@f_s_400"                    # توقيع القناة الافتراضي لكل الحلقات (ضع "signature": "" لإلغائه)
 
+def sign_config(ep, cues):
+    """إعداد التوقيع: النص وبدايته ونهايته، وهل يُعرض مع علامتي يوتيوب وتيك توك أسفل جملة الختام."""
+    sig = ep.get("signature", DEFAULT_SIGNATURE)
+    if isinstance(sig, str):
+        sig = {"text": sig}
+    if not sig or not sig.get("text"):
+        return None
+    return {"text": sig["text"],
+            "start": sig.get("start", cues[-1]["start"]),
+            "end": ep.get("duration", cues[-1]["end"] + 1.5),
+            "social": sig.get("social", ep.get("social_icons", True))}
+
+
+def build_sign_row(text, out_png, size=58, icon=66):
+    """صف التوقيع (طلب المستخدم 2026-12-19): أيقونة يوتيوب، أيقونة تيك توك، خط فاصل، ثم التوقيع (LTR).
+    نص لاتيني فقط (التوقيع)، فرسمه بـ PIL سليم؛ الأيقونات من assets/icons (simple-icons)."""
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    fdir = ROOT / "fonts"
+    font = None
+    for f in ["Tajawal-Bold.ttf", "Tajawal-Medium.ttf"]:
+        if (fdir / f).exists():
+            font = ImageFont.truetype(str(fdir / f), size)
+            break
+    if font is None:
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", size)
+    icons = [Image.open(ROOT / "assets" / "icons" / f"{n}.png").convert("RGBA").resize((icon, icon), Image.LANCZOS)
+             for n in ("youtube", "tiktok")]
+    gap, pad = 22, 24
+    bb = font.getbbox(text)
+    tw, th = bb[2] - bb[0], bb[3] - bb[1]
+    w = pad * 2 + icon * 2 + gap * 3 + 3 + tw
+    h = pad * 2 + max(icon, th + 20)
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    x, cy = pad, h // 2
+    for im in icons:
+        layer.alpha_composite(im, (x, cy - icon // 2))
+        x += icon + gap
+    d = ImageDraw.Draw(layer)
+    d.rectangle([x, cy - icon * 0.38, x + 2, cy + icon * 0.38], fill=(243, 230, 196, 150))
+    x += 3 + gap
+    d.text((x - bb[0], cy - th // 2 - bb[1]), text, font=font, fill=(243, 230, 196, 255))
+    a = layer.split()[3]
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    shadow.putalpha(a.point(lambda v: int(v * 0.75)).filter(ImageFilter.GaussianBlur(5)))
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    out.alpha_composite(shadow, (0, 3))
+    out.alpha_composite(layer)
+    out.save(out_png)
+    return w, h
+
+
 
 def build_ass(ep, cues, out_path, fonts, cuts=None):
     st = ep.get("style", {})
@@ -864,9 +915,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         s0 = sig.get("start", cues[-1]["start"])
         s1 = ep.get("duration", cues[-1]["end"] + 1.5)
         stx = sig["text"].replace("{", "(").replace("}", ")")
-        lines.append(f"Dialogue: 2,{tc(s0)},{tc(s1)},Sign,,0,0,0,," + r"{\fad(500,0)}" + stx)
+        if not sign_config(ep, cues)["social"]:     # مع علامتي المنصات يُرسم التوقيع صورةً أسفل جملة الختام (cmd_render)
+            lines.append(f"Dialogue: 2,{tc(s0)},{tc(s1)},Sign,,0,0,0,," + r"{\fad(500,0)}" + stx)
         # علامة مائية صغيرة باهتة في الزاوية العليا اليسرى طوال المقطع (بعد العبارة الافتتاحية وحتى ظهور التوقيع الكبير)
-        wm = ep.get("watermark", True)
+        wm = ep.get("watermark", False)
         if wm:
             w0 = (ep.get("hook") or {}).get("end", 0.0) if ep.get("hook") else 0.0
             # يتنقل موضعها مع كل لقطة جديدة (طلب المستخدم: ليُلاحظ)، داخل مناطق آمنة بعيدة عن
@@ -1056,8 +1108,7 @@ def cmd_render(ep, args):
     fonts_dir = str(user_fonts if user_fonts.exists() else "/usr/share/fonts")
     fade_out = ep.get("fade_out", 1.0)
     fc.append(f"{prev}trim=duration={total:.3f},"
-              f"ass='{ass}':fontsdir='{fonts_dir}',"
-              f"fade=t=in:st=0:d=0.25,fade=t=out:st={total - fade_out:.3f}:d={fade_out},format=yuv420p[v]")
+              f"ass='{ass}':fontsdir='{fonts_dir}'[vb]")
 
     # ---- الصوت: التعليق + أصوات البيئة (اختياري، بتراخيص)
     a = ep["audio"]
@@ -1085,6 +1136,22 @@ def cmd_render(ep, args):
                    f"volume={amb.get('db', -24)}dB,afade=t=in:d=0.8,afade=t=out:st={max(0, en - st - 1.2):.3f}:d=1.2,"
                    f"adelay={int(st * 1000)}|{int(st * 1000)}[amb{k}]")
         mix.append(f"[amb{k}]")
+    # ---- صف التوقيع مع علامتي يوتيوب وتيك توك: في الصفحة الأخيرة فقط، أسفل جملة الختام
+    scfg = sign_config(ep, cues)
+    vlast = "[vb]"
+    if scfg and scfg["social"]:
+        row = b / "sign_row.png"
+        rw, rh = build_sign_row(scfg["text"], row)
+        st_ = ep.get("style", {})
+        y_row = st_.get("signature_y", H - st_.get("margin_bottom", 560) + 36)
+        ain += ["-loop", "1", "-t", f"{total:.3f}", "-i", str(row)]
+        j = nin + 1 + len(amb_records)
+        s0 = scfg["start"]
+        fc.append(f"[{j}:v]format=rgba,fade=t=in:st={s0:.3f}:d=0.5:alpha=1[sg]")
+        fc.append(f"[vb][sg]overlay=x=(W-w)/2:y={int(y_row)}:enable='gte(t,{s0:.3f})'[vs]")
+        vlast = "[vs]"
+        log(f"التوقيع مع علامتي يوتيوب وتيك توك من {s0:.2f} ث عند y={int(y_row)}")
+    fc.append(f"{vlast}fade=t=in:st=0:d=0.25,fade=t=out:st={total - fade_out:.3f}:d={fade_out},format=yuv420p[v]")
     afc.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,"
                f"apad=whole_dur={total:.3f},atrim=0:{total:.3f},"
                f"afade=t=out:st={total - 1.2:.3f}:d=1.2,"
