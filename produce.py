@@ -994,7 +994,7 @@ def split_long_shots(shots, res, max_shot):
     import math
     out_s, out_r = [], []
     for s, r in zip(shots, res):
-        k = math.ceil(s["dur"] / max_shot - 0.25)
+        k = math.ceil(s["dur"] / float(s.get("max_shot", max_shot)) - 0.25)   # max_shot للمشهد نفسه يتقدم على العام (لحظات التأثير)
         info = media_info(r["path"]) if k > 1 else None
         if k <= 1 or info["image"] or info["dur"] < s["dur"] + 0.5:
             out_s.append(s); out_r.append(r)
