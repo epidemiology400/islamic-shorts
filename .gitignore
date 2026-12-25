@@ -10,3 +10,5 @@ __pycache__/
 episodes/ep16/clips/
 # نسخ احتياطية محلية يصنعها أمر patch
 episodes/*/*.before_patch_*
+# لقطتا الحلقة 32 المعالجتان محلياً (مصدرهما في licenses.csv وأمر إنشائهما في PRODUCTION.md)
+episodes/ep32/clips/
