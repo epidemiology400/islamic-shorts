@@ -588,7 +588,7 @@ def cmd_align(ep, words_file=None):
     # تمديد كل سطر حتى ما قبل التالي بقليل (أقصى 0.8 ث) ليقرأه المشاهد
     for i in range(len(times) - 1):
         times[i][1] = min(times[i + 1][0] - 0.04, times[i][1] + 0.8)
-    times[-1][1] += 1.2
+    times[-1][1] += 0.8
     for c, (a, b) in zip(ep["cues"], times):
         c["start"], c["end"] = round(a, 3), round(b, 3)
     p = ep["_dir"] / "episode.json"
@@ -596,6 +596,81 @@ def cmd_align(ep, words_file=None):
     data["cues"] = [{k: v for k, v in c.items()} for c in ep["cues"]]
     p.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"✔ وُقّتت {len(times)} جملة ({engine}) وحُفظت في episode.json")
+
+
+# ----------------------------------------------------------------- tighten: تقصير الوقفات الطويلة
+def cmd_tighten(ep, max_pause=0.6, protect=None, words_file=None):
+    """يقصّر كل صمت أطول من max_pause في ملف التعليق إلى max_pause، ويزيح build/words.json معه.
+    يُشغَّل بعد كتابة words.json وقبل align. protect: مقاطع (بداية، نهاية) لا تُمس (تلاوة آية، وقفة مقصودة)."""
+    f = ep["_dir"] / ep["audio"]["file"]
+    b = ep["_dir"] / "build"
+    b.mkdir(exist_ok=True)
+    wf = Path(words_file) if words_file else b / "words.json"
+    if not wf.exists():
+        die(f"ملف الكلمات غير موجود: {wf} (اكتبه قبل tighten حتى يبقى التزامن)")
+    raw = json.loads(wf.read_text(encoding="utf-8"))
+    ws = raw.get("words", raw) if isinstance(raw, dict) else raw
+    dur = float(probe(f)["format"]["duration"])
+    cuts = []
+    for a, z in silences(f, db=-42, d=max_pause + 0.05):
+        if a < 0.05 or z > dur - 0.05 or any(a < p1 and z > p0 for p0, p1 in (protect or [])):
+            continue
+        x0, x1 = a + max_pause * 0.45, z - max_pause * 0.55     # يبقى هامش أطول قبل الكلمة التالية (بدايات خافتة)
+        # لا يُقص ما يقع داخل كلمة بحسب توقيت الكلمات
+        if any(str(w.get("text", "")).strip() and float(w["start"]) < x0 and float(w["end"]) > x1 for w in ws):
+            log(f"  تُركت وقفة داخل كلمة عند {a:.2f} ث")
+            continue
+        cuts.append((x0, x1))
+    if not cuts:
+        return log("لا وقفات طويلة")
+    shutil.copy(f, b / (f.stem + ".before_tighten" + f.suffix))
+    keep, t = [], 0.0
+    for x0, x1 in cuts:
+        keep.append((t, x0))
+        t = x1
+    keep.append((t, dur))
+    fc = []
+    for i, (x, y) in enumerate(keep):
+        L = y - x
+        fc.append(f"[0:a]atrim={x:.4f}:{y:.4f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={max(0, L - 0.01):.4f}:d=0.01[k{i}]")
+    fc.append("".join(f"[k{i}]" for i in range(len(keep))) + f"concat=n={len(keep)}:v=0:a=1[o]")
+    tmp = b / "tight.wav"
+    run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(f), "-filter_complex", ";".join(fc),
+         "-map", "[o]", "-ar", "48000", "-ac", "1", str(tmp)])
+    shutil.move(str(tmp), str(f))
+
+    def shift(v):
+        v = float(v)
+        return round(v - sum(min(v, x1) - x0 for x0, x1 in cuts if v > x0), 4)
+    for w in ws:
+        w["start"], w["end"] = shift(w["start"]), shift(w["end"])
+    wf.write_text(json.dumps(raw, ensure_ascii=False, indent=1), encoding="utf-8")
+    new = float(probe(f)["format"]["duration"])
+    log(f"✔ قُصّرت {len(cuts)} وقفة: {dur:.2f} ث ← {new:.2f} ث (الأصل في build/). شغّل align ثم اضبط duration")
+
+
+def opening_report(shots, cues, total):
+    """فحص عناصر البقاء: إيقاع أول 8 ث، وموعد النص الشرعي، وطول الختام."""
+    first = [s for s in shots if s["start"] < 8 and not s.get("_part")]
+    longest = max((min(s["end"], 8) - s["start"] for s in shots_merge(shots) if s["start"] < 8), default=0)
+    log(("  ✔" if len(first) >= 3 and longest <= 3.6 else "  ⚠") +
+        f" أول 8 ث: {len(first)} لقطات مختلفة، أطولها {longest:.1f} ث (المطلوب 3 فأكثر، ولا تزيد عن 3.6 ث)")
+    sac = [c["start"] for c in cues if c.get("style") in ("hadith", "quran")]
+    if sac:
+        log(("  ✔" if sac[0] <= 10 else "  ⚠") + f" أول نص شرعي عند {sac[0]:.1f} ث (الأفضل ≤ 10 ث، إلا في القصص)")
+    end = total - cues[-1]["start"]
+    log(("  ✔" if end <= 5 else "  ⚠") + f" طول الختام {end:.1f} ث (المطلوب ≤ 5 ث)")
+
+
+def shots_merge(shots):
+    """يعيد المشاهد قبل التقسيم الآلي: أجزاء المقطع نفسه تُعد لقطة واحدة."""
+    out = []
+    for s in shots:
+        if s.get("_part") and out:
+            out[-1]["end"] = s["end"]
+        else:
+            out.append({"start": s["start"], "end": s["end"]})
+    return out
 
 
 # ----------------------------------------------------------------- patch: تصحيح عبارة في التسجيل
@@ -879,6 +954,9 @@ def build_ass(ep, cues, out_path, fonts, cuts=None):
     # العبارة الافتتاحية كبيرة واضحة (تظهر في غلاف المقطع بصفحة الحساب): أكبر حجم يتسع له أطول سطر
     _hl = max((len(AR_DIAC.sub("", x)) for x in ((ep.get("hook") or {}).get("text") or "x").split("\n")), default=1)
     hook_size = int(min(st.get("size_hook", 175), 1550 / max(_hl, 1)))
+    # الحديث: أكبر حجم يتسع له أطول سطر (150–215)، ليُقرأ بسهولة على الجوال
+    _hd = max((len(AR_DIAC.sub("", x)) for c in cues if c.get("style") == "hadith" for x in c["text"].split("\n")), default=30)
+    hadith_size = int(st.get("size_hadith", max(150, min(215, 5400 / max(_hd, 1)))))
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -890,7 +968,7 @@ YCbCr Matrix: TV.709
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Narr,{fonts['narration']},{st.get('size', 84)},{white},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.8,2.6,2,80,110,{mv},-1
-Style: Hadith,{fonts['hadith']},{st.get('size_hadith', 150)},{ass_color('#F6EEDC')},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,4.2,2.8,2,70,100,{mv},-1
+Style: Hadith,{fonts['hadith']},{hadith_size},{ass_color('#F6EEDC')},{white},{ass_color('#000000', 0x30)},{soft},-1,0,0,0,100,100,0,0,1,5,3,2,70,100,{mv},-1
 Style: Hook,{fonts['narration']},{hook_size},{gold},{white},{ass_color('#000000', 0x20)},{ass_color('#000000', 0x50)},-1,0,0,0,100,100,0,0,1,6,4,8,70,70,{st.get('hook_margin_top', 360)},-1
 Style: Badge,{fonts['narration']},{st.get('size_badge', 46)},{ass_color('#EADCB8')},{white},{soft},{ass_color('#000000', 0x88)},-1,0,0,0,100,100,0,0,3,10,0,9,60,70,{st.get('badge_margin_top', 300)},-1
 Style: Sign,{fonts['narration']},{st.get('size_signature', 66)},{ass_color('#F3E6C4')},{white},{soft},{ass_color('#000000', 0x60)},-1,0,0,0,100,100,1,0,1,3,2.4,8,90,90,{st.get('signature_margin_top', 420)},-1
@@ -938,6 +1016,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines.append(f"Dialogue: 2,{tc(cues[a_ - 1]['start'])},{tc(cues[b_ - 1]['end'])},Badge,,0,0,0,,"
                      + r"{\fad(250,250)}" + bt)
     words = load_words(ep) if st.get("karaoke") else None
+    if st.get("text_shade", True):                  # تعتيم ناعم خلف الحديث والآية يفصل النص عن حركة اللقطة
+        for c in cues:
+            if c.get("style") in ("hadith", "quran"):
+                size = c.get("size") or (hadith_size if c["style"] == "hadith" else st.get("size_quran", 190))
+                n = c["text"].count("\n") + 1
+                y1, y0 = H - mv + 50, H - mv - int(n * size * 1.05) - 50
+                lines.append(f"Dialogue: 0,{tc(c['start'])},{tc(c['end'])},Narr,,0,0,0,,"
+                             + r"{\an7\pos(0,0)\fad(160,200)\bord0\shad0\blur45\1c&H000000&\1a&H58&\p1}"
+                             + f"m -200 {y0} l {W + 200} {y0} l {W + 200} {y1} l -200 {y1}" + r"{\p0}")
     for ci, c in enumerate(cues):
         style = {"quran": "Quran", "hadith": "Hadith"}.get(c.get("style", ""), "Narr")
         if words and style == "Narr" and not c.get("ref_second_line"):
@@ -1106,7 +1193,7 @@ def cmd_render(ep, args):
     ass = b / "subs.ass"
     build_ass(ep, cues, ass, fonts, cuts=[float(x["start"]) for x in shots])
     fonts_dir = str(user_fonts if user_fonts.exists() else "/usr/share/fonts")
-    fade_out = ep.get("fade_out", 1.0)
+    fade_out = ep.get("fade_out", 0.35)
     fc.append(f"{prev}trim=duration={total:.3f},"
               f"ass='{ass}':fontsdir='{fonts_dir}'[vb]")
 
@@ -1151,10 +1238,10 @@ def cmd_render(ep, args):
         fc.append(f"[vb][sg]overlay=x=(W-w)/2:y={int(y_row)}:enable='gte(t,{s0:.3f})'[vs]")
         vlast = "[vs]"
         log(f"التوقيع مع علامتي يوتيوب وتيك توك من {s0:.2f} ث عند y={int(y_row)}")
-    fc.append(f"{vlast}fade=t=in:st=0:d=0.25,fade=t=out:st={total - fade_out:.3f}:d={fade_out},format=yuv420p[v]")
+    fc.append(f"{vlast}fade=t=out:st={total - fade_out:.3f}:d={fade_out},format=yuv420p[v]")
     afc.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first,"
                f"apad=whole_dur={total:.3f},atrim=0:{total:.3f},"
-               f"afade=t=out:st={total - 1.2:.3f}:d=1.2,"
+               f"afade=t=out:st={total - 0.4:.3f}:d=0.4,"
                f"loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[a]")
 
     name = ep.get("slug", "episode") + ("_TEST" if test_only else "")
@@ -1193,6 +1280,7 @@ def cmd_render(ep, args):
     firsts = [(sf, sh) for sf, sh in zip(seg_files, shots) if not sh.get("_part")]
     contact_sheet([x[0] for x in firsts], [x[1] for x in firsts], out_dir / "contact_sheet.jpg")
     verify(out, total)
+    opening_report(shots, cues, total)
     if test_only:
         log("⚠ هذا إخراج اختباري بمقاطع اختبار — لا يُنشر.")
     if any(x.get("needs_review") for x in report):
@@ -1262,12 +1350,15 @@ def verify(out, total):
 # ----------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description="خط إنتاج الفيديوهات القصيرة")
-    ap.add_argument("command", choices=["doctor", "check", "fetch", "tts", "align", "patch", "render", "all"])
+    ap.add_argument("command", choices=["doctor", "check", "fetch", "tts", "align", "tighten", "patch", "render", "all"])
     ap.add_argument("episode", nargs="?")
     ap.add_argument("--best", action="store_true", help="ترميز أبطأ بجودة أعلى")
     ap.add_argument("--words", help="ملف JSON بتوقيت الكلمات (بديل عن التفريغ)")
     ap.add_argument("--at", nargs=2, type=float, metavar=("START", "END"), help="patch: موضع العبارة بالثواني")
     ap.add_argument("--with", dest="with_file", help="patch: ملف العبارة المصحَّحة")
+    ap.add_argument("--max-pause", type=float, default=0.6, help="tighten: أقصى وقفة بالثواني")
+    ap.add_argument("--protect", nargs=2, type=float, action="append", metavar=("START", "END"),
+                    help="tighten: مقطع لا تُقصَّر وقفاته (تلاوة، وقفة مقصودة)؛ يمكن تكراره")
     args = ap.parse_args()
     if args.command == "patch":
         if not (args.episode and args.at and args.with_file):
@@ -1278,6 +1369,8 @@ def main():
     if not args.episode:
         die("حدد مجلد الحلقة")
     ep = load_episode(args.episode)
+    if args.command == "tighten":
+        return cmd_tighten(ep, args.max_pause, args.protect, args.words)
     if args.command == "all":                       # من البداية إلى النهاية
         if ep["audio"].get("from_tts"):
             cmd_tts(ep)
