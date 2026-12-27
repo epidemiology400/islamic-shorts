@@ -823,9 +823,9 @@ def shot_filter(info, dur, look, motion, src_in):
     Z = 1.0 + motion.get("zoom", 0.06)
     d = max(dur, 0.1)
     if motion.get("dir", "in") == "in":
-        zexpr = f"(1+({Z}-1)*t/{d:.3f})"
+        zexpr = f"min({Z},(1+({Z}-1)*t/{d:.3f}))"
     else:
-        zexpr = f"({Z}-({Z}-1)*t/{d:.3f})"
+        zexpr = f"max(1,({Z}-({Z}-1)*t/{d:.3f}))"   # لا يقل التكبير عن 1 إن تجاوز t مدة اللقطة بإطار (وإلا فشل crop)
     f = [
         f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos",
         f"crop={W}:{H}",
