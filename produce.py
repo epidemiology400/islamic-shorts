@@ -970,6 +970,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Narr,{fonts['narration']},{st.get('size', 84)},{white},{white},{soft},{soft},-1,0,0,0,100,100,0,0,1,3.8,2.6,2,80,110,{mv},-1
 Style: Hadith,{fonts['hadith']},{hadith_size},{ass_color('#F6EEDC')},{white},{ass_color('#000000', 0x30)},{soft},-1,0,0,0,100,100,0,0,1,5,3,2,70,100,{mv},-1
 Style: Hook,{fonts['narration']},{hook_size},{gold},{white},{ass_color('#000000', 0x20)},{ass_color('#000000', 0x50)},-1,0,0,0,100,100,0,0,1,6,4,8,70,70,{st.get('hook_margin_top', 360)},-1
+Style: Kicker,{fonts['narration']},{st.get('size_kicker', 74)},{white},{white},{soft},{ass_color('#000000', 0x70)},-1,0,0,0,100,100,0,0,3,14,0,8,90,90,{st.get('kicker_margin_top', 250)},-1
 Style: Badge,{fonts['narration']},{st.get('size_badge', 46)},{ass_color('#EADCB8')},{white},{soft},{ass_color('#000000', 0x88)},-1,0,0,0,100,100,0,0,3,10,0,9,60,70,{st.get('badge_margin_top', 300)},-1
 Style: Sign,{fonts['narration']},{st.get('size_signature', 66)},{ass_color('#F3E6C4')},{white},{soft},{ass_color('#000000', 0x60)},-1,0,0,0,100,100,1,0,1,3,2.4,8,90,90,{st.get('signature_margin_top', 420)},-1
 Style: Mark,{fonts['narration']},{st.get('size_watermark', 44)},{ass_color('#FFFFFF', 0x30)},{white},{ass_color('#000000', 0x80)},{ass_color('#000000', 0xA0)},-1,0,0,0,100,100,1,0,1,2.2,1.6,7,60,60,{st.get('watermark_margin_top', 250)},-1
@@ -986,6 +987,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             ht = ht.replace(w, r"{\c" + white + "}" + w + r"{\c}", 1)
         lines.append(f"Dialogue: 1,{tc(hook.get('start', 0.0))},{tc(hook.get('end', 3.0))},Hook,,0,0,0,,"
                      + r"{\fad(0,280)\fscx112\fscy112\t(0,260,\fscx100\fscy100)}" + ht)
+        if hook.get("kicker"):      # سطر صغير فوق العبارة الافتتاحية بعبارة البحث («دعاء …»)؛ تيك توك يفهرس النص الظاهر
+            kt = hook["kicker"].replace("{", "(").replace("}", ")")
+            lines.append(f"Dialogue: 1,{tc(hook.get('start', 0.0))},{tc(hook.get('end', 3.0))},Kicker,,0,0,0,,"
+                         + r"{\fad(0,280)}" + kt)
     sig = ep.get("signature", DEFAULT_SIGNATURE)    # توقيع القناة على آخر لقطة (من بداية الجملة الأخيرة حتى النهاية)
     if isinstance(sig, str):
         sig = {"text": sig}
