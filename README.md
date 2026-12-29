@@ -20,6 +20,7 @@ episodes/<الحلقة>/
 | `python3 produce.py tts episodes/ep01` | يولّد التعليق من ElevenLabs ويوقّت الترجمة تلقائياً |
 | `python3 produce.py align episodes/ep01` | يوقّت الترجمة على ملف صوتي موجود (Whisper إن وُجد، وإلا ElevenLabs Scribe) |
 | `python3 produce.py fetch episodes/ep01` | يختار مقطعاً لكل مشهد ويجلبه: Pixabay أولاً ثم Pexels |
+| `python3 produce.py graphics episodes/ep01` | يرسم مشاهد الرسوم المتحركة (shots فيها "graphic") إلى clips/ بترخيص own؛ بعد align وقبل render |
 | `python3 produce.py render episodes/ep01` | المونتاج والإخراج النهائي، ثم فحص المواصفات |
 | `python3 produce.py all episodes/ep01` | من البداية إلى النهاية |
 
@@ -126,3 +127,24 @@ images.pexels.com
 ### أحجام الخطوط (طلب المستخدم 2026-11-29: كل النصوص كبيرة واضحة)
 
 القيم الافتراضية في produce.py: السرد 84، الحديث 150–215 آلياً بحسب أطول سطر مع تعتيم ناعم خلف النص (Amiri؛ `"text_shade": false` لإلغاء التعتيم)، الآية 190 (Amiri Quran؛ مقاييس الخطين الداخلية تجعل حجمهما الظاهر أصغر من رقمهما)، سطر التخريج 52، التوثيق 46، والعبارة الافتتاحية حتى 175 آلياً. **لا تضع size أو size_hadith أو size_quran في style بالحلقات الجديدة** (الحلقات 1–5 فيها قيم قديمة أصغر). واجعل سطر الحديث نحو 30 حرفاً على الأكثر ليبقى في سطرين.
+
+## مشاهد الرسوم المتحركة (من 2026-12-29، انظر DIRECTION.md القسم 11)
+
+تصميم أصلي للقناة يُرسم بـ `graphics.py` (صفحة SVG تُصوَّر إطاراً إطاراً بـ Playwright): سماء متدرجة وشمس وغيوم تتحرك، وأفق بقباب ومآذن عامة، وماء، وإطار ذهبي رفيع، وشريط معتم خفيف خلف منطقة الترجمة. بلا شخصيات. لا تدرج لوني ولا حبيبات على هذه المشاهد في render.
+
+```json
+{"id": "s06", "at": {"cue": 6}, "desc": "...", "transition": "cut",
+ "graphic": {"scene": "mizan", "palette": "dawn", "keyword": "ثقيلتان", "tilt": -13, "left": "gems"}}
+```
+
+| scene | المعاملات | يصلح لـ |
+|---|---|---|
+| `mizan` | `tilt` درجات (سالب = اليسرى أثقل)، `tilt_from`، `at` (وقت الميل)، `left`/`right`: `gems` `pearls` `feather` `gold` `heart` | الثقل في الميزان، الموازنة بين عملين |
+| `palm` | `count` (1 أو أكثر)، `grow` (مدة النمو) | غرس نخلة في الجنة |
+| `chest` | `open` (وقت الفتح) | كنز من كنوز الجنة |
+| `steps` | `items`: [{`label`, `icon` اختياري}]، `times` (ث من بداية المشهد؛ سالب = ظاهر من البداية)، `active` | دعاء أو عمل من خطوات؛ قسّمه على عدة مشاهد بتراكم الخطوات |
+| `counter` | `value`، `from`، `count` (مدة العدّ)، `suffix`، `label` | الأعداد والمضاعفات |
+| `icon` | `icon`: `book` `drop` `sun` `moon` `heart` `star` `house` `scale` `check` `quote`، `label`، `color` | ذكر لوقت، فضل واحد |
+| `plain` | — | خلفية فقط (تحت بطاقة نص طويل) |
+
+مشترك: `palette` (`dawn`، `day`، `night`)، `keyword` (كلمة ذهبية بخط Amiri أعلى المشهد؛ `keyword_y`، `keyword_size`)، `y` لإزاحة الرمز، `band: false` لإلغاء الشريط المعتم. ومع `"style": {"hadith_card": true}` يظهر الحديث والآية على بطاقة فاتحة بإطار ذهبي بنص داكن. للمعاينة السريعة: `graphics.still(spec, t, dur, "out.png", Path("build/g"))`.

@@ -392,8 +392,8 @@ def cmd_fetch(ep):
     ok = fail = 0
     dead = set()                                    # مزودون تعذر الوصول إليهم في هذا التشغيل
     for s in shots:
-        if find_manual_clip(ep_dir, s["id"], manual.get(s["id"])) or s["id"] in fetched:
-            continue
+        if s.get("graphic") or find_manual_clip(ep_dir, s["id"], manual.get(s["id"])) or s["id"] in fetched:
+            continue                                # مشاهد الرسوم تُرسم بأمر graphics لا تُجلب
         queries = [s["query"]] + s.get("alt_queries", [])
         rec = None
         for prov in provider_order(ep):
@@ -751,6 +751,46 @@ def cmd_patch(ep, start, end, new_file):
 
 
 # ----------------------------------------------------------------- doctor: الأدوات والاتصال
+def cmd_graphics(ep):
+    """يرسم مشاهد الرسوم المتحركة (shots فيها "graphic") إلى clips/<id>.mp4 بترخيص own.
+    يُشغَّل بعد align (حين تثبت التوقيتات) وقبل render، ويُعاد بعد أي ترقيع يغيّر التوقيت."""
+    import graphics
+    cues = cue_times(ep)
+    shots = resolve_shots(ep, cues, ep["duration"])
+    ep_dir = ep["_dir"]
+    clips = ep_dir / "clips"
+    clips.mkdir(exist_ok=True)
+    kf = ep_dir / "build" / "graphics_keys.json"
+    kf.parent.mkdir(exist_ok=True)
+    keys = json.loads(kf.read_text()) if kf.exists() else {}
+    lic = ep_dir / "licenses.csv"
+    rows = read_manual_licenses(ep_dir)
+    n = 0
+    for s in shots:
+        g = s.get("graphic")
+        if not g:
+            continue
+        dur = round(s["dur"] + 1.0, 2)                # هامش للانتقالات
+        out = clips / f"{s['id']}.mp4"
+        key = hashlib.sha1(json.dumps([g, dur, (ROOT / "graphics.py").stat().st_mtime], sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+        if out.exists() and keys.get(s["id"]) == key:
+            log(f"  ▸ {s['id']} (من الذاكرة)")
+        else:
+            log(f"  ▸ {s['id']}: رسم «{g.get('scene', 'plain')}» {dur:.2f} ث …")
+            graphics.render_clip(g, dur, out, ep_dir / "build" / "graphics")
+            keys[s["id"]] = key
+            n += 1
+        rows[s["id"]] = {"shot_id": s["id"], "file": out.name, "source": "own", "url": "",
+                         "author": "أثرٌ يبقى", "license": "تصميم رسوم خاص بالقناة"}
+    with open(lic, "w", encoding="utf-8", newline="") as fh:
+        wr = csv.DictWriter(fh, fieldnames=["shot_id", "file", "source", "url", "author", "license"])
+        wr.writeheader()
+        for r in rows.values():
+            wr.writerow({k: r.get(k, "") for k in wr.fieldnames})
+    kf.write_text(json.dumps(keys, indent=1))
+    log(f"✔ رُسم {n} مشهد (المحفوظ في clips/ مع سطر ترخيص own)")
+
+
 def cmd_doctor():
     import importlib.util, requests
     log("① الأدوات")
@@ -826,6 +866,9 @@ def shot_filter(info, dur, look, motion, src_in):
         zexpr = f"min({Z},(1+({Z}-1)*t/{d:.3f}))"
     else:
         zexpr = f"max(1,({Z}-({Z}-1)*t/{d:.3f}))"   # لا يقل التكبير عن 1 إن تجاوز t مدة اللقطة بإطار (وإلا فشل crop)
+    if look == "none":                              # مشهد رسوم متحركة من تصميمنا: بلا تدرج ولا حبيبات ولا تظليل ولا تكبير
+        return ",".join([f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos", f"crop={W}:{H}",
+                         f"fps={FPS}", "setsar=1", "format=yuv420p"])
     f = [
         f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos",
         f"crop={W}:{H}",
@@ -1021,7 +1064,18 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines.append(f"Dialogue: 2,{tc(cues[a_ - 1]['start'])},{tc(cues[b_ - 1]['end'])},Badge,,0,0,0,,"
                      + r"{\fad(250,250)}" + bt)
     words = load_words(ep) if st.get("karaoke") else None
-    if st.get("text_shade", True):                  # تعتيم ناعم خلف الحديث والآية يفصل النص عن حركة اللقطة
+    card = st.get("hadith_card", False)             # بطاقة ورقية فاتحة بإطار ذهبي خلف النص الشرعي (بدل التعتيم)، ونص داكن
+    if card:
+        for c in cues:
+            if c.get("style") in ("hadith", "quran"):
+                size = c.get("size") or (hadith_size if c["style"] == "hadith" else st.get("size_quran", 190))
+                n = c["text"].count("\n") + 1
+                y1, y0 = H - mv + 60, H - mv - int(n * size * 1.0) - 40
+                for (dx, col, a) in ((0, "#C9A15A", 0), (10, "#FBF5E8", 0), (18, "#D4A64A", 0), (21, "#FBF5E8", 0)):
+                    lines.append(f"Dialogue: 0,{tc(c['start'])},{tc(c['end'])},Narr,,0,0,0,,"
+                                 + r"{\an7\pos(0,0)\fad(200,200)\bord0\shad0\1c" + ass_color(col, a) + r"\p1}"
+                                 + f"m {50 + dx} {y0 + dx} l {W - 50 - dx} {y0 + dx} l {W - 50 - dx} {y1 - dx} l {50 + dx} {y1 - dx}" + r"{\p0}")
+    if st.get("text_shade", True) and not card:     # تعتيم ناعم خلف الحديث والآية يفصل النص عن حركة اللقطة
         for c in cues:
             if c.get("style") in ("hadith", "quran"):
                 size = c.get("size") or (hadith_size if c["style"] == "hadith" else st.get("size_quran", 190))
@@ -1051,7 +1105,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 if w in p:
                     p = p.replace(w, r"{\c" + gold + "}" + w + r"{\c}", 1) if style != "Quran" else p
             body.append(p)
-        txt = r"{\fad(160,200)" + (r"\fs%d" % c["size"] if c.get("size") else "") + "}" + r"\N".join(body)
+        cardtag = (r"\1c" + ass_color("#3A2A16") + r"\3c" + ass_color("#FBF5E8") + r"\bord1\shad0") if (card and style in ("Hadith", "Quran")) else ""
+        if cardtag:
+            body = [x.replace(r"{\c" + gold + "}", r"{\c" + ass_color("#9A6A14") + "}").replace(r"{\c}", r"{\c" + ass_color("#3A2A16") + "}") for x in body]
+        txt = r"{\fad(160,200)" + cardtag + (r"\fs%d" % c["size"] if c.get("size") else "") + "}" + r"\N".join(body)
         lines.append(f"Dialogue: 0,{tc(c['start'])},{tc(c['end'])},{style},,0,0,0,,{txt}")
     out_path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8-sig")
 
@@ -1164,7 +1221,8 @@ def cmd_render(ep, args):
                 inputs = ["-i", str(r["path"])]
             else:
                 inputs = ["-stream_loop", "-1", "-t", f"{L:.3f}", "-i", str(r["path"])]
-        vf = shot_filter(info, L, s.get("look", "neutral"), s.get("motion", {}), src_in)
+        look_ = "none" if s.get("graphic") else s.get("look", "neutral")
+        vf = shot_filter(info, L, look_, s.get("motion", {}), src_in)
         if speed != 1.0:
             vf = f"setpts=PTS/{speed:.5f}," + vf
         vf += f",trim=duration={L:.3f},setpts=PTS-STARTPTS"
@@ -1355,7 +1413,7 @@ def verify(out, total):
 # ----------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description="خط إنتاج الفيديوهات القصيرة")
-    ap.add_argument("command", choices=["doctor", "check", "fetch", "tts", "align", "tighten", "patch", "render", "all"])
+    ap.add_argument("command", choices=["doctor", "check", "fetch", "tts", "align", "tighten", "patch", "graphics", "render", "all"])
     ap.add_argument("episode", nargs="?")
     ap.add_argument("--best", action="store_true", help="ترميز أبطأ بجودة أعلى")
     ap.add_argument("--words", help="ملف JSON بتوقيت الكلمات (بديل عن التفريغ)")
@@ -1380,9 +1438,11 @@ def main():
         if ep["audio"].get("from_tts"):
             cmd_tts(ep)
         cmd_fetch(ep)
+        cmd_graphics(ep)
         return cmd_render(load_episode(args.episode), args)
     {"check": lambda: cmd_check(ep), "fetch": lambda: cmd_fetch(ep), "tts": lambda: cmd_tts(ep),
-     "align": lambda: cmd_align(ep, args.words), "render": lambda: cmd_render(ep, args)}[args.command]()
+     "align": lambda: cmd_align(ep, args.words), "graphics": lambda: cmd_graphics(ep),
+     "render": lambda: cmd_render(ep, args)}[args.command]()
 
 
 if __name__ == "__main__":
