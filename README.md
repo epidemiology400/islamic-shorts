@@ -147,4 +147,4 @@ images.pexels.com
 | `icon` | `icon`: `book` `drop` `sun` `moon` `heart` `star` `house` `scale` `check` `quote`، `label`، `color` | ذكر لوقت، فضل واحد |
 | `plain` | — | خلفية فقط (تحت بطاقة نص طويل) |
 
-مشترك: `palette` (`dawn`، `day`، `night`)، `keyword` (كلمة ذهبية بخط Amiri أعلى المشهد؛ `keyword_y`، `keyword_size`)، `y` لإزاحة الرمز، `band: false` لإلغاء الشريط المعتم. ومع `"style": {"hadith_card": true}` يظهر الحديث والآية على بطاقة فاتحة بإطار ذهبي بنص داكن. للمعاينة السريعة: `graphics.still(spec, t, dur, "out.png", Path("build/g"))`.
+مشترك: `palette` (`dawn`، `day`، `night`)، `keyword` (كلمة ذهبية بخط Amiri أعلى المشهد؛ `keyword_y`، `keyword_size`)، `y` لإزاحة الرمز، `band: false` لإلغاء الشريط المعتم، و`stage_scale`/`stage_dy` لتصغير الرمز وإزاحته (للصور الثابتة اليومية). ومع `"style": {"hadith_card": true}` يظهر الحديث والآية على بطاقة فاتحة بإطار ذهبي بنص داكن. للمعاينة السريعة: `graphics.still(spec, t, dur, "out.png", Path("build/g"))`.

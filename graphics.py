@@ -233,6 +233,9 @@ function content(g, x, y, kind, t){
 function render(t){
   clouds(t); waves(t); twinkle(t);
   const st = $("stage"); st.innerHTML = ""; const top = $("top"); top.innerHTML = "";
+  // للصور الثابتة: تصغير الرمز المحوري وإزاحته (stage_scale، stage_dy) ليتسع النص
+  const sc = P.stage_scale || 1, dy = P.stage_dy || 0;
+  st.setAttribute("transform", `translate(${540 * (1 - sc)},${760 * (1 - sc) + dy}) scale(${sc})`);
   (SCENES[P.scene] || SCENES.plain)(st, t);
   keyword(top, t);
   $("band").setAttribute("opacity", P.band === false ? 0 : 1);
