@@ -73,6 +73,14 @@ function el(tag, attrs, parent, text){ const e = document.createElementNS(NS, ta
   if (parent) parent.appendChild(e); return e; }
 const clamp = x => x < 0 ? 0 : x > 1 ? 1 : x;
 const ease = x => { x = clamp(x); return (1 - Math.cos(Math.PI * x)) / 2; };
+// منحنى بيزييه مكعّب مثل CSS cubic-bezier (فكرة مكتبة bezier-easing، تنفيذ مستقل): حركة تبدأ سريعة وتهدأ بنعومة
+const bez = (x1, y1, x2, y2) => { const A = (a, b) => 1 - 3 * b + 3 * a, B = (a, b) => 3 * b - 6 * a, C = a => 3 * a;
+  const f = (t, a, b) => ((A(a, b) * t + B(a, b)) * t + C(a)) * t, df = (t, a, b) => 3 * A(a, b) * t * t + 2 * B(a, b) * t + C(a);
+  return x => { x = clamp(x); if (x === 0 || x === 1) return x; let t = x;
+    for (let i = 0; i < 8; i++) { const d = df(t, x1, x2); if (Math.abs(d) < 1e-6) break; t -= (f(t, x1, x2) - x) / d; }
+    t = clamp(t); return f(t, y1, y2); }; };
+const easeOut = bez(0.16, 1, 0.3, 1);     // دخول العناصر وصعود العدّاد: سريع ثم يهدأ (expo-out)
+const easeStd = bez(0.4, 0, 0.2, 1);      // حركة عنصر ظاهر من موضع إلى آخر (standard)
 const back = x => { x = clamp(x); const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 const AR = n => String(n).replace(/[0-9]/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
 const D = P._dur;
@@ -143,7 +151,7 @@ function keyword(top, t){ if (!P.keyword) return;
   const k = back((t - 0.15) / 0.6); const y = P.keyword_y || 420;
   const g = el("g", {transform:`translate(540,${y}) scale(${0.7 + 0.3 * k})`, opacity:clamp((t - 0.1) / 0.35)}, top);
   el("text", {x:0, y:0, "text-anchor":"middle", "font-size":P.keyword_size || 132, fill:"url(#gold)", class:"kw", stroke:"#7A5420", "stroke-width":1.5, filter:"url(#shadow)", direction:"rtl"}, g, P.keyword);
-  const w = Math.min(820, P.keyword.length * 62 * ease((t - 0.4) / 0.6));
+  const w = Math.min(820, P.keyword.length * 62 * easeOut((t - 0.4) / 0.7));
   el("path", {d:`M${-w/2},44 Q0,${64} ${w/2},44`, stroke:"#D4A64A", "stroke-width":4, fill:"none"}, g); }
 
 // ---------- المشاهد
@@ -178,7 +186,7 @@ const SCENES = {
       [[-40, top + 40], [36, top + 46], [0, top + 60]].forEach(([dx, dy]) => { for (let d = 0; d < 7; d++)
         el("circle", {cx:dx + (d % 3 - 1) * 12, cy:dy + Math.floor(d / 3) * 12, r:8, fill:"#E08A2E"}, g); }); } },
   chest(st, t){  // صندوق كنز يُفتح فيخرج النور: open وقت الفتح
-    const cx = 540, cy = P.y || 860; const o = ease((t - (P.open || 0.8)) / 0.8);
+    const cx = 540, cy = P.y || 860; const o = easeStd((t - (P.open || 0.8)) / 0.8);
     const g = el("g", {filter:"url(#shadow)"}, st);
     if (o > 0) { el("circle", {cx:cx, cy:cy - 40, r:300 * o, fill:"url(#glow)"}, g);
       for (let i = 0; i < 9; i++) el("rect", {x:cx - 6, y:cy - 420 * o, width:12, height:320 * o, rx:6, fill:"#FFF1B8", opacity:.55, transform:`rotate(${-60 + i * 15} ${cx} ${cy - 40})`}, g); }
@@ -204,7 +212,7 @@ const SCENES = {
       const sz = pillW(it[i].label, 50) > 700 ? 40 : 50;
       pill(st, xs - 100, y, it[i].label, active ? COLORS[i % COLORS.length] : "#7D6A5E", Math.min(1, k), sz, true); } },
   counter(st, t){ // عدّاد ذهبي يصعد إلى value خلال count ث، وتحته label
-    const cx = 540, cy = P.y || 740, R = 190; const p = ease((t - 0.3) / (P.count || 1.6));
+    const cx = 540, cy = P.y || 740, R = 190; const p = easeOut((t - 0.3) / (P.count || 1.6));  // يتباطأ قرب الرقم الأخير كعدّادات الإحصاءات
     const v = Math.round((P.from || 0) + ((P.value || 100) - (P.from || 0)) * p);
     const g = el("g", {filter:"url(#shadow)"}, st);
     el("circle", {cx:cx, cy:cy, r:R + 26, fill:"#2E6B5E"}, g);

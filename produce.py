@@ -1029,7 +1029,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         for w in sorted(hook.get("highlight", []), key=len, reverse=True):
             ht = ht.replace(w, r"{\c" + white + "}" + w + r"{\c}", 1)
         lines.append(f"Dialogue: 1,{tc(hook.get('start', 0.0))},{tc(hook.get('end', 3.0))},Hook,,0,0,0,,"
-                     + r"{\fad(0,280)\fscx112\fscy112\t(0,260,\fscx100\fscy100)}" + ht)
+                     + r"{\fad(0,280)\fscx112\fscy112\t(0,340,0.45,\fscx100\fscy100)}" + ht)   # تباطؤ ناعم (accel<1) بدل حركة خطية
         if hook.get("kicker"):      # سطر صغير فوق العبارة الافتتاحية بعبارة البحث («دعاء …»)؛ تيك توك يفهرس النص الظاهر
             kt = hook["kicker"].replace("{", "(").replace("}", ")")
             # kicker_start: يظهر بعد الإطار الأول بقليل حتى لا تتراكم ثلاث طبقات نص في أول ثانية (2026-12-30)
