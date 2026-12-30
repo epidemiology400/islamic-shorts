@@ -757,22 +757,7 @@
    "at": {
     "cue": 1
    },
-   "desc": "واسعة متحركة (تسريع زمني): ساحة سوق مراكش القديمة تموج بالحركة (لقي تاجر ربه) + العبارة الافتتاحية",
-   "query": "marrakech",
-   "alt_queries": [
-    "jemaa el fnaa"
-   ],
-   "look": "twilight",
-   "transition": "cut",
-   "pixabay_id": 128301
-  },
-  {
-   "id": "s02",
-   "at": {
-    "cue": 1,
-    "offset": 2.6
-   },
-   "desc": "قريبة: يدا رجل تعدّان مالاً (تاجر يداين الناس) — بلا وجه",
+   "desc": "قريبة متحركة من أول إطار: يدا رجل تعدّان مالاً على قميص داكن (لقي تاجر ربه) + العبارة الافتتاحية — بلا وجه",
    "query": "counting money",
    "alt_queries": [
     "cash hands"
@@ -780,6 +765,21 @@
    "look": "twilight",
    "transition": "cut",
    "pixabay_id": 50629
+  },
+  {
+   "id": "s02",
+   "at": {
+    "cue": 1,
+    "offset": 2.6
+   },
+   "desc": "واسعة متحركة (تسريع زمني): ساحة سوق مراكش القديمة (فتجاوز عنه)",
+   "query": "marrakech",
+   "alt_queries": [
+    "jemaa el fnaa"
+   ],
+   "look": "twilight",
+   "transition": "cut",
+   "pixabay_id": 128301
   },
   {
    "id": "s03",
