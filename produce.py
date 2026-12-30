@@ -1032,8 +1032,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                      + r"{\fad(0,280)\fscx112\fscy112\t(0,260,\fscx100\fscy100)}" + ht)
         if hook.get("kicker"):      # سطر صغير فوق العبارة الافتتاحية بعبارة البحث («دعاء …»)؛ تيك توك يفهرس النص الظاهر
             kt = hook["kicker"].replace("{", "(").replace("}", ")")
-            lines.append(f"Dialogue: 1,{tc(hook.get('start', 0.0))},{tc(hook.get('end', 3.0))},Kicker,,0,0,0,,"
-                         + r"{\fad(0,280)}" + kt)
+            # kicker_start: يظهر بعد الإطار الأول بقليل حتى لا تتراكم ثلاث طبقات نص في أول ثانية (2026-12-30)
+            k0 = hook.get("kicker_start", hook.get("start", 0.0))
+            fin = 200 if k0 > hook.get("start", 0.0) else 0
+            lines.append(f"Dialogue: 1,{tc(k0)},{tc(hook.get('end', 3.0))},Kicker,,0,0,0,,"
+                         + r"{\fad(" + str(fin) + r",280)}" + kt)
     sig = ep.get("signature", DEFAULT_SIGNATURE)    # توقيع القناة على آخر لقطة (من بداية الجملة الأخيرة حتى النهاية)
     if isinstance(sig, str):
         sig = {"text": sig}
