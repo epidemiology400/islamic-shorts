@@ -303,6 +303,7 @@ BLOCK_TAGS = {
     "jesus", "buddha", "buddhism", "temple", "hindu", "statue", "idol", "halloween", "zodiac",
     "horoscope", "tarot", "skull", "blood", "gun", "weapon", "ai generated", "3d", "animation",
     "cartoon", "illustration", "render", "cgi",
+    "bacon", "pork", "pig", "ham", "sausage", "salami", "pepperoni",   # لحم الخنزير (جُلب لحم مقدد في الحلقة 38)
 }
 
 

@@ -12,3 +12,5 @@ episodes/ep16/clips/
 episodes/*/*.before_patch_*
 # لقطتا الحلقة 32 المعالجتان محلياً (مصدرهما في licenses.csv وأمر إنشائهما في PRODUCTION.md)
 episodes/ep32/clips/
+# مقاطع الحلقة 38 نُزّلت يدوياً من Pixabay (روابطها في licenses.csv)
+episodes/ep38/clips/
