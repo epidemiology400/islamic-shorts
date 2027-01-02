@@ -14,3 +14,5 @@ episodes/*/*.before_patch_*
 episodes/ep32/clips/
 # مقاطع الحلقة 38 نُزّلت يدوياً من Pixabay (روابطها في licenses.csv)
 episodes/ep38/clips/
+# مقاطع الحلقة 40 نُزّلت يدوياً من Pixabay (روابطها في licenses.csv)
+episodes/ep40/clips/
