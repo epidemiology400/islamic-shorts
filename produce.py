@@ -434,10 +434,19 @@ def cmd_fetch(ep):
             continue
         dest = media / f"{rec['source'].lower()}_{rec['id']}.mp4"
         if not dest.exists():
-            r = http_get(rec.pop("dl"), stream=True, timeout=180)
-            with open(dest, "wb") as fh:
-                for chunk in r.iter_content(1 << 20):
-                    fh.write(chunk)
+            dl = rec.pop("dl")
+            try:
+                r = http_get(dl, stream=True, timeout=180)
+                with open(dest, "wb") as fh:
+                    for chunk in r.iter_content(1 << 20):
+                        fh.write(chunk)
+            except RuntimeError as e:
+                # CDN Pixabay يرد 429 على requests أحياناً ويقبل curl (2027-01-02): نجرّب curl قبل الفشل
+                if "429" not in str(e) or not shutil.which("curl"):
+                    raise
+                if dest.exists():
+                    dest.unlink()
+                subprocess.run(["curl", "-sSfL", "--retry", "3", "-o", str(dest), dl], check=True)
         rec.pop("dl", None)
         used.add(rec["id"])
         info = rec.pop("info")
