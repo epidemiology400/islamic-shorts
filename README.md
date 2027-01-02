@@ -11,6 +11,17 @@ episodes/<الحلقة>/
   out/             الناتج: MP4 + SRT + تقرير التراخيص + نص النِّسبة للوصف + صورة مراجعة
 ```
 
+## ملفات التشغيل اليومي
+
+| الملف | فيه |
+|---|---|
+| `WORKFLOW.md` | إجراء الحلقة اليومية كاملاً |
+| `DIRECTION.md` و`PRODUCTION_STANDARD.md` | التوجيه الإخراجي ونظام المستخدم |
+| `TOPICS.md` | سجل المواضيع المشترك بين الفيديو والصورة (منع التكرار) |
+| `SEASONS.md` | تقويم المواسم وما يُتجنب فيها |
+| `PLAN.md` | خطة الأسبوع من المراجعة الأسبوعية |
+| `PERFORMANCE.md` | سجل أرقام الأداء الأسبوعي |
+
 ## الأوامر
 
 | الأمر | ماذا يفعل |
@@ -20,6 +31,7 @@ episodes/<الحلقة>/
 | `python3 produce.py tts episodes/ep01` | يولّد التعليق من ElevenLabs ويوقّت الترجمة تلقائياً |
 | `python3 produce.py align episodes/ep01` | يوقّت الترجمة على ملف صوتي موجود (Whisper إن وُجد، وإلا ElevenLabs Scribe) |
 | `python3 produce.py fetch episodes/ep01` | يختار مقطعاً لكل مشهد ويجلبه: Pixabay أولاً ثم Pexels |
+| `python3 produce.py speechcheck episodes/ep01 --words build/scribe.json` | يقارن تفريغاً مستقلاً لملف التعليق بنص script كلمة كلمة، ويذكر كل فرق بثانيته (رمز الخروج 2 عند وجود فروق). لا يكشف التشكيل والتجويد |
 | `python3 produce.py graphics episodes/ep01` | يرسم مشاهد الرسوم المتحركة (shots فيها "graphic") إلى clips/ بترخيص own؛ بعد align وقبل render |
 | `python3 produce.py render episodes/ep01` | المونتاج والإخراج النهائي، ثم فحص المواصفات |
 | `python3 produce.py all episodes/ep01` | من البداية إلى النهاية |

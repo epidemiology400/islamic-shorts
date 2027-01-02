@@ -599,6 +599,73 @@ def cmd_align(ep, words_file=None):
     log(f"✔ وُقّتت {len(times)} جملة ({engine}) وحُفظت في episode.json")
 
 
+# ----------------------------------------------------------------- speechcheck: مقارنة المنطوق بالنص
+def _say_forms(tok):
+    """الصور المقبولة لسماع كلمة من script. التنوين المكتوب نوناً (عَمَلِنْ، ثُلُثَنْ) يُسمع بلا نون أو بألف."""
+    n = norm_ar(tok)
+    forms = {n}
+    if len(n) > 3 and re.search("[\u064E\u064F\u0650]ن\u0652[^\u0621-\u0652]*$", tok):
+        forms |= {n[:-1], n[:-1] + "ا"}
+    return forms
+
+
+def speech_diff(script, words):
+    """محاذاة كلمة بكلمة (أقل تعديل). يعيد (الفروق، عدد المكتوب، عدد المسموع)؛
+    الفرق: (النوع، المكتوب، المسموع، بداية، نهاية، رقم السطر في script)."""
+    salat = " صلى الله عليه وسلم "
+    ref = [(tok, ln, _say_forms(tok))
+           for ln, line in enumerate(script.split("\n"), 1)
+           for tok in re.sub(r"\[[^\]]*\]", " ", line).replace("ﷺ", salat).split() if norm_ar(tok)]
+    hyp = [(tok, float(w["start"]), float(w["end"]), norm_ar(tok))
+           for w in words if w.get("type", "word") == "word"
+           for tok in w.get("text", w.get("word", "")).replace("ﷺ", salat).split() if norm_ar(tok)]
+    R, H = len(ref), len(hyp)
+    D = [[0] * (H + 1) for _ in range(R + 1)]
+    for a in range(R, -1, -1):
+        for b in range(H, -1, -1):
+            if a == R or b == H:
+                D[a][b] = (R - a) + (H - b)
+            elif hyp[b][3] in ref[a][2]:
+                D[a][b] = D[a + 1][b + 1]
+            else:
+                D[a][b] = 1 + min(D[a + 1][b + 1], D[a + 1][b], D[a][b + 1])
+    out, a, b = [], 0, 0
+    while a < R or b < H:
+        if a < R and b < H and hyp[b][3] in ref[a][2]:
+            a, b = a + 1, b + 1
+        elif a < R and b < H and D[a][b] == 1 + D[a + 1][b + 1]:
+            out.append(("مختلف", ref[a][0], hyp[b][0], hyp[b][1], hyp[b][2], ref[a][1]))
+            a, b = a + 1, b + 1
+        elif a < R and D[a][b] == 1 + D[a + 1][b]:
+            t0 = hyp[b - 1][2] if b else 0.0
+            out.append(("لم يُسمع", ref[a][0], "", t0, hyp[b][1] if b < H else t0, ref[a][1]))
+            a += 1
+        else:
+            out.append(("زائد", "", hyp[b][0], hyp[b][1], hyp[b][2], ref[min(a, R - 1)][1]))
+            b += 1
+    return out, R, H
+
+
+def cmd_speechcheck(ep, words_file):
+    """يقارن تفريغاً مستقلاً (سماعاً فعلياً للملف) بنص script كلمة كلمة. يخرج برمز 2 عند وجود فروق.
+    لا يكشف خطأ التشكيل ولا أحكام التجويد: ذلك يحتاج سماع متقن."""
+    if not words_file:
+        die("حدد ملف التفريغ المستقل: --words build/scribe.json")
+    raw = json.loads(Path(words_file).read_text(encoding="utf-8"))
+    ws = raw.get("words", raw) if isinstance(raw, dict) else raw
+    script = ep["audio"]["script"]
+    if any(ch for w in ws for ch in w.get("text", "") if ch == "[") or not ws:
+        die("التفريغ فارغ أو فيه وسوم الأداء: هذا نص الطلب نفسه لا سماع مستقل. فرّغ vo_master.wav لا عقدة الكلام")
+    diffs, n_ref, n_hyp = speech_diff(script, ws)
+    log(f"المكتوب {n_ref} كلمة، المسموع {n_hyp} كلمة، مواضع الفرق {len(diffs)}")
+    for kind, a, b, t0, t1, ln in diffs:
+        log(f"  ⚠ {t0:6.2f}–{t1:6.2f} ث | سطر {ln} | {kind}: المكتوب «{a}» ← المسموع «{b}»")
+    if diffs:
+        log("راجع كل موضع: خطأ نطق (رقّعه) أو خطأ تفريغ (علّله في PRODUCTION.md)")
+        sys.exit(2)
+    log("✔ كل الكلمات مسموعة كما كُتبت (لا يشمل التشكيل والتجويد)")
+
+
 # ----------------------------------------------------------------- tighten: تقصير الوقفات الطويلة
 def cmd_tighten(ep, max_pause=0.6, protect=None, words_file=None):
     """يقصّر كل صمت أطول من max_pause في ملف التعليق إلى max_pause، ويزيح build/words.json معه.
@@ -1417,7 +1484,7 @@ def verify(out, total):
 # ----------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description="خط إنتاج الفيديوهات القصيرة")
-    ap.add_argument("command", choices=["doctor", "check", "fetch", "tts", "align", "tighten", "patch", "graphics", "render", "all"])
+    ap.add_argument("command", choices=["doctor", "check", "fetch", "tts", "align", "tighten", "patch", "speechcheck", "graphics", "render", "all"])
     ap.add_argument("episode", nargs="?")
     ap.add_argument("--best", action="store_true", help="ترميز أبطأ بجودة أعلى")
     ap.add_argument("--words", help="ملف JSON بتوقيت الكلمات (بديل عن التفريغ)")
@@ -1438,6 +1505,8 @@ def main():
     ep = load_episode(args.episode)
     if args.command == "tighten":
         return cmd_tighten(ep, args.max_pause, args.protect, args.words)
+    if args.command == "speechcheck":
+        return cmd_speechcheck(ep, args.words)
     if args.command == "all":                       # من البداية إلى النهاية
         if ep["audio"].get("from_tts"):
             cmd_tts(ep)
